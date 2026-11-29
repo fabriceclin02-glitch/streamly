@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "titles": [
   {
    "id": "nosferatu",
@@ -2494,33 +2494,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cosmos-war-of-the-planets",
-   "type": "film",
-   "auto": "archive",
-   "title": "Cosmos: War of the Planets",
-   "year": 1977,
-   "by": "Louis Alex",
-   "genres": [
-    "Science-fiction",
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 89,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "A spaceship intercepts a mysterious message and then crashes on the planet the message is being sent from. There they uncover a force that threatens to take over the Earth. There is an AVI of the film here . You can find out more about this movie on its IMDB page .",
-   "src": {
-    "archive": "Cosmos_War_of_the_Planets"
-   },
-   "poster": "https://archive.org/services/img/Cosmos_War_of_the_Planets",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cyrano-debergerac",
    "type": "film",
    "auto": "archive",
@@ -2570,6 +2543,33 @@
     "archive": "Horror_Express"
    },
    "poster": "https://archive.org/services/img/Horror_Express",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-cosmos-war-of-the-planets",
+   "type": "film",
+   "auto": "archive",
+   "title": "Cosmos: War of the Planets",
+   "year": 1977,
+   "by": "Louis Alex",
+   "genres": [
+    "Science-fiction",
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 89,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "A spaceship intercepts a mysterious message and then crashes on the planet the message is being sent from. There they uncover a force that threatens to take over the Earth. There is an AVI of the film here . You can find out more about this movie on its IMDB page .",
+   "src": {
+    "archive": "Cosmos_War_of_the_Planets"
+   },
+   "poster": "https://archive.org/services/img/Cosmos_War_of_the_Planets",
    "lic": "Domaine public"
   },
   {
@@ -5143,32 +5143,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-beatthedevil1953",
-   "type": "film",
-   "auto": "archive",
-   "title": "Beat the Devil",
-   "year": 1953,
-   "by": "Inconnu",
-   "genres": [
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "epic",
-   "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
-   ],
-   "tagline": "",
-   "desc": "A group of crooks are headed to Africa in search of land with Uranium. Mystic Nights Videos",
-   "src": {
-    "archive": "BeatTheDevil1953"
-   },
-   "poster": "https://archive.org/services/img/BeatTheDevil1953",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-berlinsymphonyofagreatcity",
    "type": "film",
    "auto": "archive",
@@ -5193,6 +5167,32 @@
     "archive": "BerlinSymphonyofaGreatCity"
    },
    "poster": "https://archive.org/services/img/BerlinSymphonyofaGreatCity",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-beatthedevil1953",
+   "type": "film",
+   "auto": "archive",
+   "title": "Beat the Devil",
+   "year": 1953,
+   "by": "Inconnu",
+   "genres": [
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "A group of crooks are headed to Africa in search of land with Uranium. Mystic Nights Videos",
+   "src": {
+    "archive": "BeatTheDevil1953"
+   },
+   "poster": "https://archive.org/services/img/BeatTheDevil1953",
    "lic": "Domaine public"
   },
   {
@@ -6641,6 +6641,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-hemp-for-victory-1942",
+   "type": "film",
+   "auto": "archive",
+   "title": "Hemp for Victory",
+   "year": 1942,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 13,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "US government propaganda film made during WWII touting the virtues of hemp. The film was aimed at farmers at a time when the miltary was facing a shortage of hemp, it shows how hemp is grown and processed into rope and other products. You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "Hemp_for_victory_1942"
+   },
+   "poster": "https://archive.org/services/img/Hemp_for_victory_1942",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-sabotage-1936",
    "type": "film",
    "auto": "archive",
@@ -6692,32 +6718,6 @@
     "archive": "rogues_tavern"
    },
    "poster": "https://archive.org/services/img/rogues_tavern",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-hemp-for-victory-1942",
-   "type": "film",
-   "auto": "archive",
-   "title": "Hemp for Victory",
-   "year": 1942,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 13,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "US government propaganda film made during WWII touting the virtues of hemp. The film was aimed at farmers at a time when the miltary was facing a shortage of hemp, it shows how hemp is grown and processed into rope and other products. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "Hemp_for_victory_1942"
-   },
-   "poster": "https://archive.org/services/img/Hemp_for_victory_1942",
    "lic": "Domaine public"
   },
   {
@@ -6879,32 +6879,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-gulliverstravels720p-652",
-   "type": "film",
-   "auto": "archive",
-   "title": "Gulliver's Travels [720p]",
-   "year": 1939,
-   "by": "Fleischer Studios",
-   "genres": [
-    "Animation"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "meadow",
-   "pal": [
-    "#7ed957",
-    "#2a7a3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "Gulliver's Travels (1939) is a public domain cartoon. This is a 720p scene rip (gullivers.travels.1939.720p.bluray.x264-cinefile) of the Blu-Ray. IMDB Link ~~~~ Watch movies on Youtube @ PDFREETV Watch movie trailers on Youtube @ TheTrailerArchive",
-   "src": {
-    "archive": "GulliversTravels720p_652"
-   },
-   "poster": "https://archive.org/services/img/GulliversTravels720p_652",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-drillerkilleruncut1979",
    "type": "film",
    "auto": "archive",
@@ -6928,6 +6902,32 @@
     "archive": "DrillerKillerUncut1979"
    },
    "poster": "https://archive.org/services/img/DrillerKillerUncut1979",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-gulliverstravels720p-652",
+   "type": "film",
+   "auto": "archive",
+   "title": "Gulliver's Travels [720p]",
+   "year": 1939,
+   "by": "Fleischer Studios",
+   "genres": [
+    "Animation"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "meadow",
+   "pal": [
+    "#7ed957",
+    "#2a7a3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "Gulliver's Travels (1939) is a public domain cartoon. This is a 720p scene rip (gullivers.travels.1939.720p.bluray.x264-cinefile) of the Blu-Ray. IMDB Link ~~~~ Watch movies on Youtube @ PDFREETV Watch movie trailers on Youtube @ TheTrailerArchive",
+   "src": {
+    "archive": "GulliversTravels720p_652"
+   },
+   "poster": "https://archive.org/services/img/GulliversTravels720p_652",
    "lic": "Domaine public"
   },
   {
@@ -8778,33 +8778,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cc-1917-10-22-theadventurer",
-   "type": "film",
-   "auto": "archive",
-   "title": "Charlie Chaplin's \"The Adventurer\"",
-   "year": 1917,
-   "by": "Inconnu",
-   "genres": [
-    "Muet",
-    "Aventure"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Charlie Chaplin's 62nd Film Released Oct. 22 1917 The Adventurer is a short comedy film written and directed by Charlie Chaplin. It is the last out of the twelve films made while he was under contract for the Mutual Film Corportation. Chaplin plays an escaped convict on the run from prison guards. He falls into favor with a wealthy family after he saves a young lady (Edna Purviance) from drowning, but her suitor…",
-   "src": {
-    "archive": "CC_1917_10_22_TheAdventurer"
-   },
-   "poster": "https://archive.org/services/img/CC_1917_10_22_TheAdventurer",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-the-grapes-of-wrath-1940",
    "type": "film",
    "auto": "archive",
@@ -8830,6 +8803,33 @@
     "archive": "the-grapes-of-wrath-1940"
    },
    "poster": "https://archive.org/services/img/the-grapes-of-wrath-1940",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-cc-1917-10-22-theadventurer",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"The Adventurer\"",
+   "year": 1917,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Aventure"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplin's 62nd Film Released Oct. 22 1917 The Adventurer is a short comedy film written and directed by Charlie Chaplin. It is the last out of the twelve films made while he was under contract for the Mutual Film Corportation. Chaplin plays an escaped convict on the run from prison guards. He falls into favor with a wealthy family after he saves a young lady (Edna Purviance) from drowning, but her suitor…",
+   "src": {
+    "archive": "CC_1917_10_22_TheAdventurer"
+   },
+   "poster": "https://archive.org/services/img/CC_1917_10_22_TheAdventurer",
    "lic": "Domaine public"
   },
   {
@@ -8993,32 +8993,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-daughter-of-horror",
-   "type": "film",
-   "auto": "archive",
-   "title": "Daughter of Horror",
-   "year": 1955,
-   "by": "John Parker",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 54,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Also known as Dementia. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "daughter_of_horror"
-   },
-   "poster": "https://archive.org/services/img/daughter_of_horror",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-the-second-woman",
    "type": "film",
    "auto": "archive",
@@ -9043,6 +9017,32 @@
     "archive": "The_Second_Woman_"
    },
    "poster": "https://archive.org/services/img/The_Second_Woman_",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-daughter-of-horror",
+   "type": "film",
+   "auto": "archive",
+   "title": "Daughter of Horror",
+   "year": 1955,
+   "by": "John Parker",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 54,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Also known as Dementia. You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "daughter_of_horror"
+   },
+   "poster": "https://archive.org/services/img/daughter_of_horror",
    "lic": "Domaine public"
   },
   {
@@ -10515,33 +10515,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-silent-santa-claus",
-   "type": "film",
-   "auto": "archive",
-   "title": "Santa Claus",
-   "year": 1925,
-   "by": "Inconnu",
-   "genres": [
-    "Muet",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Film libre de droits, version intégrale.",
-   "src": {
-    "archive": "silent-santa-claus"
-   },
-   "poster": "https://archive.org/services/img/silent-santa-claus",
-   "lic": "Domaine public (œuvre de 1925)"
-  },
-  {
    "id": "ar-rainbowvalley",
    "type": "film",
    "auto": "archive",
@@ -10568,6 +10541,33 @@
    },
    "poster": "https://archive.org/services/img/RainbowValley",
    "lic": "Domaine public"
+  },
+  {
+   "id": "ar-silent-santa-claus",
+   "type": "film",
+   "auto": "archive",
+   "title": "Santa Claus",
+   "year": 1925,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Film libre de droits, version intégrale.",
+   "src": {
+    "archive": "silent-santa-claus"
+   },
+   "poster": "https://archive.org/services/img/silent-santa-claus",
+   "lic": "Domaine public (œuvre de 1925)"
   },
   {
    "id": "ar-gammera",
@@ -11391,8 +11391,7 @@
     "archive": "Werewolf_In_A_Girls_Dormitory"
    },
    "poster": "https://archive.org/services/img/Werewolf_In_A_Girls_Dormitory",
-   "lic": "Domaine public",
-   "isNew": 1
+   "lic": "Domaine public"
   },
   {
    "id": "ar-thearizonaraiders",
@@ -11553,32 +11552,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-youngland",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Young Land",
-   "year": 1959,
-   "by": "Patrick Ford, C.V. Whitney, Lowell J. Farrell",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 86,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "An American gunslinger (Dennis Hopper) kills a Mexican man in California immediately after the Mexican-American war. The killer is arrested and put on trial for murder with the Hispanic population waiting to learn of American justice.",
-   "src": {
-    "archive": "YoungLand"
-   },
-   "poster": "https://archive.org/services/img/YoungLand",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-gangsters-of-the-frontier-1944",
    "type": "film",
    "auto": "archive",
@@ -11603,6 +11576,32 @@
     "archive": "gangsters_of_the_frontier_1944"
    },
    "poster": "https://archive.org/services/img/gangsters_of_the_frontier_1944",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-youngland",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Young Land",
+   "year": 1959,
+   "by": "Patrick Ford, C.V. Whitney, Lowell J. Farrell",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 86,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "An American gunslinger (Dennis Hopper) kills a Mexican man in California immediately after the Mexican-American war. The killer is arrested and put on trial for murder with the Hispanic population waiting to learn of American justice.",
+   "src": {
+    "archive": "YoungLand"
+   },
+   "poster": "https://archive.org/services/img/YoungLand",
    "lic": "Domaine public"
   },
   {
