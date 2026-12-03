@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "titles": [
   {
    "id": "nosferatu",
@@ -2121,6 +2121,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-publicmovies212",
+   "type": "film",
+   "auto": "archive",
+   "title": "Public Domain Movies",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "this is a lot of public domain movies",
+   "src": {
+    "archive": "publicmovies212"
+   },
+   "poster": "https://archive.org/services/img/publicmovies212",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-invasionofthebeegirls",
    "type": "film",
    "auto": "archive",
@@ -2176,29 +2202,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-publicmovies212",
+   "id": "ar-grave-of-the-vampire-movie",
    "type": "film",
    "auto": "archive",
-   "title": "Public Domain Movies",
-   "year": 1930,
+   "title": "Grave of the Vampire",
+   "year": 1974,
    "by": "Inconnu",
    "genres": [
-    "Drame"
+    "Horreur"
    ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
+   "age": "12+",
+   "min": 89,
+   "art": "horror",
    "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "this is a lot of public domain movies",
+   "desc": "William Smith tracks down his father, a vampire who raped his mother. The IMDB entry is here . The mpeg2 file has nav-packets, so you can load it into DVDAuthorGUI (a free program) to create a DVD to watch on your television.",
    "src": {
-    "archive": "publicmovies212"
+    "archive": "Grave_of_the_Vampire_movie"
    },
-   "poster": "https://archive.org/services/img/publicmovies212",
+   "poster": "https://archive.org/services/img/Grave_of_the_Vampire_movie",
    "lic": "Domaine public"
   },
   {
@@ -2228,29 +2254,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-grave-of-the-vampire-movie",
+   "id": "ar-new-adventures-of-tarzan",
    "type": "film",
    "auto": "archive",
-   "title": "Grave of the Vampire",
-   "year": 1974,
+   "title": "New Adventures of Tarzan",
+   "year": 1930,
    "by": "Inconnu",
    "genres": [
-    "Horreur"
+    "Aventure"
    ],
-   "age": "12+",
-   "min": 89,
-   "art": "horror",
+   "age": "Tous publics",
+   "min": 80,
+   "art": "sea",
    "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
+    "#1a5c8a",
+    "#03111f",
+    "#7ae0ff"
    ],
    "tagline": "",
-   "desc": "William Smith tracks down his father, a vampire who raped his mother. The IMDB entry is here . The mpeg2 file has nav-packets, so you can load it into DVDAuthorGUI (a free program) to create a DVD to watch on your television.",
+   "desc": "Film libre de droits, version intégrale.",
    "src": {
-    "archive": "Grave_of_the_Vampire_movie"
+    "archive": "new_adventures_of_tarzan"
    },
-   "poster": "https://archive.org/services/img/Grave_of_the_Vampire_movie",
+   "poster": "https://archive.org/services/img/new_adventures_of_tarzan",
    "lic": "Domaine public"
   },
   {
@@ -2279,32 +2305,6 @@
     "archive": "ScarletStreet"
    },
    "poster": "https://archive.org/services/img/ScarletStreet",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-new-adventures-of-tarzan",
-   "type": "film",
-   "auto": "archive",
-   "title": "New Adventures of Tarzan",
-   "year": 1930,
-   "by": "Inconnu",
-   "genres": [
-    "Aventure"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "sea",
-   "pal": [
-    "#1a5c8a",
-    "#03111f",
-    "#7ae0ff"
-   ],
-   "tagline": "",
-   "desc": "Film libre de droits, version intégrale.",
-   "src": {
-    "archive": "new_adventures_of_tarzan"
-   },
-   "poster": "https://archive.org/services/img/new_adventures_of_tarzan",
    "lic": "Domaine public"
   },
   {
@@ -2362,32 +2362,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-theflyingdeuces",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Flying Deuces",
-   "year": 1939,
-   "by": "Boris Morros",
-   "genres": [
-    "Comédie"
-   ],
-   "age": "Tous publics",
-   "min": 69,
-   "art": "family",
-   "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "This was the first comedy that Laurel and Hardy starred in without producer Hal Roach, although they had previously been \"guest stars\" in four MGM movies. After they finished making \"The Flying Deuces,\" they returned to Hal Roach Studios to make films. In order to make this movie, producer Boris Morros bought the rights to the 1931 French film \"Les deux legionnaires,\" which had a similar plot. \"The Flying Deuces\"…",
-   "src": {
-    "archive": "TheFlyingDeuces"
-   },
-   "poster": "https://archive.org/services/img/TheFlyingDeuces",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-meet-john-doe",
    "type": "film",
    "auto": "archive",
@@ -2411,6 +2385,32 @@
     "archive": "meet_john_doe"
    },
    "poster": "https://archive.org/services/img/meet_john_doe",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-theflyingdeuces",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Flying Deuces",
+   "year": 1939,
+   "by": "Boris Morros",
+   "genres": [
+    "Comédie"
+   ],
+   "age": "Tous publics",
+   "min": 69,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "This was the first comedy that Laurel and Hardy starred in without producer Hal Roach, although they had previously been \"guest stars\" in four MGM movies. After they finished making \"The Flying Deuces,\" they returned to Hal Roach Studios to make films. In order to make this movie, producer Boris Morros bought the rights to the 1931 French film \"Les deux legionnaires,\" which had a similar plot. \"The Flying Deuces\"…",
+   "src": {
+    "archive": "TheFlyingDeuces"
+   },
+   "poster": "https://archive.org/services/img/TheFlyingDeuces",
    "lic": "Domaine public"
   },
   {
@@ -2520,32 +2520,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-horror-express",
-   "type": "film",
-   "auto": "archive",
-   "title": "Horror Express",
-   "year": 1973,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 87,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "In 1906, on a train racing through Siberia, Christopher Lee and Peter Cushing are engulfed in nightmare when a frozen missing link comes to life. You can load the mpeg2 file into DVDAuthorGUI (a free program) and, with the push of a button, quickly create the structure of a DVD to watch on your television (after burning with ImgBurn or the like).",
-   "src": {
-    "archive": "Horror_Express"
-   },
-   "poster": "https://archive.org/services/img/Horror_Express",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cosmos-war-of-the-planets",
    "type": "film",
    "auto": "archive",
@@ -2570,6 +2544,32 @@
     "archive": "Cosmos_War_of_the_Planets"
    },
    "poster": "https://archive.org/services/img/Cosmos_War_of_the_Planets",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-horror-express",
+   "type": "film",
+   "auto": "archive",
+   "title": "Horror Express",
+   "year": 1973,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 87,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "In 1906, on a train racing through Siberia, Christopher Lee and Peter Cushing are engulfed in nightmare when a frozen missing link comes to life. You can load the mpeg2 file into DVDAuthorGUI (a free program) and, with the push of a button, quickly create the structure of a DVD to watch on your television (after burning with ImgBurn or the like).",
+   "src": {
+    "archive": "Horror_Express"
+   },
+   "poster": "https://archive.org/services/img/Horror_Express",
    "lic": "Domaine public"
   },
   {
@@ -2679,32 +2679,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-teaserama",
-   "type": "film",
-   "auto": "archive",
-   "title": "Teaserama",
-   "year": 1955,
-   "by": "Irving Klaw and Paula Klaw",
-   "genres": [
-    "Comédie"
-   ],
-   "age": "Tous publics",
-   "min": 67,
-   "art": "family",
-   "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "This, uh, documentary is a compilation of performances by strippers and comedians featuring Bettie Page and Tempest Storm. IMDb Page",
-   "src": {
-    "archive": "Teaserama"
-   },
-   "poster": "https://archive.org/services/img/Teaserama",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-shame",
    "type": "film",
    "auto": "archive",
@@ -2755,6 +2729,32 @@
     "archive": "Quicksand_clear"
    },
    "poster": "https://archive.org/services/img/Quicksand_clear",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-teaserama",
+   "type": "film",
+   "auto": "archive",
+   "title": "Teaserama",
+   "year": 1955,
+   "by": "Irving Klaw and Paula Klaw",
+   "genres": [
+    "Comédie"
+   ],
+   "age": "Tous publics",
+   "min": 67,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "This, uh, documentary is a compilation of performances by strippers and comedians featuring Bettie Page and Tempest Storm. IMDb Page",
+   "src": {
+    "archive": "Teaserama"
+   },
+   "poster": "https://archive.org/services/img/Teaserama",
    "lic": "Domaine public"
   },
   {
@@ -2916,32 +2916,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-mommartz-altersporno-1970",
-   "type": "film",
-   "auto": "archive",
-   "title": "1970 Altersporno (Old Age Porn)",
-   "year": 1970,
-   "by": "Lutz Mommartz",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "With Ludwig Chateau. The film is the question to an old sculptor from Düsseldorf whether he was willing to participate in an Old Age Porn. On a search for a cuple for a love story with sex beyond the 70 Herbert Götzinger sent me to his colleagues sculptor Ludwig Chateau. During my surprise visit with the running camera, asking if he would be willing to do his part, he attacked me: \"Is not that enough what they're…",
-   "src": {
-    "archive": "Mommartz_Altersporno_1970"
-   },
-   "poster": "https://archive.org/services/img/Mommartz_Altersporno_1970",
-   "lic": "Creative Commons (by-nc-sa/4.0)"
-  },
-  {
    "id": "ar-iron-mask",
    "type": "film",
    "auto": "archive",
@@ -2967,6 +2941,32 @@
     "archive": "iron_mask"
    },
    "poster": "https://archive.org/services/img/iron_mask",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-childbride",
+   "type": "film",
+   "auto": "archive",
+   "title": "Child Bride",
+   "year": 1938,
+   "by": "Kroger Babb",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 62,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "Schoolteacher in a rural community campaigns to stop the practice of older men marrying young, underage girls.",
+   "src": {
+    "archive": "ChildBride"
+   },
+   "poster": "https://archive.org/services/img/ChildBride",
    "lic": "Domaine public"
   },
   {
@@ -3026,6 +3026,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-mommartz-altersporno-1970",
+   "type": "film",
+   "auto": "archive",
+   "title": "1970 Altersporno (Old Age Porn)",
+   "year": 1970,
+   "by": "Lutz Mommartz",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "With Ludwig Chateau. The film is the question to an old sculptor from Düsseldorf whether he was willing to participate in an Old Age Porn. On a search for a cuple for a love story with sex beyond the 70 Herbert Götzinger sent me to his colleagues sculptor Ludwig Chateau. During my surprise visit with the running camera, asking if he would be willing to do his part, he attacked me: \"Is not that enough what they're…",
+   "src": {
+    "archive": "Mommartz_Altersporno_1970"
+   },
+   "poster": "https://archive.org/services/img/Mommartz_Altersporno_1970",
+   "lic": "Creative Commons (by-nc-sa/4.0)"
+  },
+  {
    "id": "ar-colorcrazinessthethreestooges",
    "type": "film",
    "auto": "archive",
@@ -3049,32 +3075,6 @@
     "archive": "ColorCrazinessTheThreeStooges"
    },
    "poster": "https://archive.org/services/img/ColorCrazinessTheThreeStooges",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-childbride",
-   "type": "film",
-   "auto": "archive",
-   "title": "Child Bride",
-   "year": 1938,
-   "by": "Kroger Babb",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 62,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "Schoolteacher in a rural community campaigns to stop the practice of older men marrying young, underage girls.",
-   "src": {
-    "archive": "ChildBride"
-   },
-   "poster": "https://archive.org/services/img/ChildBride",
    "lic": "Domaine public"
   },
   {
@@ -3241,6 +3241,34 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-detour",
+   "type": "film",
+   "auto": "archive",
+   "title": "Detour",
+   "year": 1945,
+   "by": "Inconnu",
+   "genres": [
+    "Policier",
+    "Thriller",
+    "Drame"
+   ],
+   "age": "12+",
+   "min": 67,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "\"Man is involved in two freakish accidents that make him look like a murderer. Poverty row masterwork that is the most precise elucidation of the noir theme of explicit fatalism.\" - noir expert Spencer Selby | Cast: Tom Neal, Ann Savage, Claudia Drake, Edmund MacDonald. | A B-movie, it was shot in six days. The film, budgeted for $89,000 and ended up costing $117,000 to make.",
+   "src": {
+    "archive": "Detour"
+   },
+   "poster": "https://archive.org/services/img/Detour",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-cc-1915-12-18-aburlesqueoncarmen",
    "type": "film",
    "auto": "archive",
@@ -3320,34 +3348,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-detour",
-   "type": "film",
-   "auto": "archive",
-   "title": "Detour",
-   "year": 1945,
-   "by": "Inconnu",
-   "genres": [
-    "Policier",
-    "Thriller",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 67,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "\"Man is involved in two freakish accidents that make him look like a murderer. Poverty row masterwork that is the most precise elucidation of the noir theme of explicit fatalism.\" - noir expert Spencer Selby | Cast: Tom Neal, Ann Savage, Claudia Drake, Edmund MacDonald. | A B-movie, it was shot in six days. The film, budgeted for $89,000 and ended up costing $117,000 to make.",
-   "src": {
-    "archive": "Detour"
-   },
-   "poster": "https://archive.org/services/img/Detour",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-warofthewildcats-johnwayne1943",
    "type": "film",
    "auto": "archive",
@@ -3398,6 +3398,32 @@
     "archive": "Inner_Sanctum_movie"
    },
    "poster": "https://archive.org/services/img/Inner_Sanctum_movie",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-rockstar-2011",
+   "type": "film",
+   "auto": "archive",
+   "title": "Rockstar",
+   "year": 2011,
+   "by": "Imtiaz Ali",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "Rockstar is a 2011 Indian Hindi - language musical - romantic drama film written and directed by Imtiaz Ali and produced by former Eros International head Sunil Lulla and Shree Ashtavinayak Cine Vision Limited chief Dhilin Mehta , starring Ranbir Kapoor and Nargis Fakhri with music composed by A. R. Rahman . The film also features Moufid Aziz, Aditi Rao Hydari , Piyush Mishra , Shernaz Patel , Kumud Mishra in…",
+   "src": {
+    "archive": "rockstar-2011"
+   },
+   "poster": "https://archive.org/services/img/rockstar-2011",
    "lic": "Domaine public"
   },
   {
@@ -3483,29 +3509,30 @@
    "lic": "Domaine public (œuvre de 1924)"
   },
   {
-   "id": "ar-rockstar-2011",
+   "id": "ar-haxan-tinted-and-subtitled",
    "type": "film",
    "auto": "archive",
-   "title": "Rockstar",
-   "year": 2011,
-   "by": "Imtiaz Ali",
+   "title": "Haxan",
+   "year": 1922,
+   "by": "Inconnu",
    "genres": [
-    "Drame"
+    "Horreur",
+    "Muet"
    ],
-   "age": "Tous publics",
+   "age": "12+",
    "min": 80,
-   "art": "drama",
+   "art": "horror",
    "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "Rockstar is a 2011 Indian Hindi - language musical - romantic drama film written and directed by Imtiaz Ali and produced by former Eros International head Sunil Lulla and Shree Ashtavinayak Cine Vision Limited chief Dhilin Mehta , starring Ranbir Kapoor and Nargis Fakhri with music composed by A. R. Rahman . The film also features Moufid Aziz, Aditi Rao Hydari , Piyush Mishra , Shernaz Patel , Kumud Mishra in…",
+   "desc": "Häxan (Haxan) is a 1922 film, more information here: Source for this video: video uploaded in .avi format For more information on public domain films, where to watch them, where to download them, and legal status info, visit",
    "src": {
-    "archive": "rockstar-2011"
+    "archive": "Haxan_tinted_and_subtitled"
    },
-   "poster": "https://archive.org/services/img/rockstar-2011",
+   "poster": "https://archive.org/services/img/Haxan_tinted_and_subtitled",
    "lic": "Domaine public"
   },
   {
@@ -3560,33 +3587,6 @@
     "archive": "ConcreteCowboys"
    },
    "poster": "https://archive.org/services/img/ConcreteCowboys",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-haxan-tinted-and-subtitled",
-   "type": "film",
-   "auto": "archive",
-   "title": "Haxan",
-   "year": 1922,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur",
-    "Muet"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Häxan (Haxan) is a 1922 film, more information here: Source for this video: video uploaded in .avi format For more information on public domain films, where to watch them, where to download them, and legal status info, visit",
-   "src": {
-    "archive": "Haxan_tinted_and_subtitled"
-   },
-   "poster": "https://archive.org/services/img/Haxan_tinted_and_subtitled",
    "lic": "Domaine public"
   },
   {
@@ -3775,6 +3775,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-night-of-the-living-dead-1080p",
+   "type": "film",
+   "auto": "archive",
+   "title": "Night of the Living Dead",
+   "year": 1968,
+   "by": "Russell W. Streiner, Karl Hardman",
+   "genres": [
+    "Science-fiction",
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 95,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "This is the full 1080p Blu-Ray rip (m2ts) of \"Night of the Living Dead\" ( IMDB ) as well as other versions derived from it. The mkv's each have the DTS and AC3 soundtracks with the chapters info included. Please enjoy and let me know if there are problems with any of the files.",
+   "src": {
+    "archive": "Night.Of.The.Living.Dead_1080p"
+   },
+   "poster": "https://archive.org/services/img/Night.Of.The.Living.Dead_1080p",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-cc-1917-04-16-thecure",
    "type": "film",
    "auto": "archive",
@@ -3803,6 +3830,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-horror-hotel",
+   "type": "film",
+   "auto": "archive",
+   "title": "City of the Dead/Horror Hotel",
+   "year": 1960,
+   "by": "Ben Arbeid",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 75,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "College student Nan Barlow visits the village of Whitewood as research for her paper on witchcraft in New England, particularly the case of Elizabeth Selwyn. Her tutor, Professor Alan Driscoll(Lee), recommends the Raven's Inn, run by a Mrs. Newless. Rather unwisely, given the amount of low-hanging fog outside(and against the advice of Mrs. Newless), Nan takes an immediate interest in the basement... You can find…",
+   "src": {
+    "archive": "Horror_Hotel"
+   },
+   "poster": "https://archive.org/services/img/Horror_Hotel",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-mommartz-weg-zum-nachbarn-1968",
    "type": "film",
    "auto": "archive",
@@ -3827,33 +3880,6 @@
    },
    "poster": "https://archive.org/services/img/Mommartz_Weg_zum_Nachbarn_1968",
    "lic": "Creative Commons (by-nc-sa/4.0)"
-  },
-  {
-   "id": "ar-night-of-the-living-dead-1080p",
-   "type": "film",
-   "auto": "archive",
-   "title": "Night of the Living Dead",
-   "year": 1968,
-   "by": "Russell W. Streiner, Karl Hardman",
-   "genres": [
-    "Science-fiction",
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 95,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "This is the full 1080p Blu-Ray rip (m2ts) of \"Night of the Living Dead\" ( IMDB ) as well as other versions derived from it. The mkv's each have the DTS and AC3 soundtracks with the chapters info included. Please enjoy and let me know if there are problems with any of the files.",
-   "src": {
-    "archive": "Night.Of.The.Living.Dead_1080p"
-   },
-   "poster": "https://archive.org/services/img/Night.Of.The.Living.Dead_1080p",
-   "lic": "Domaine public"
   },
   {
    "id": "ar-bloodonthesun",
@@ -3938,32 +3964,6 @@
     "archive": "behave_yourself_ipod"
    },
    "poster": "https://archive.org/services/img/behave_yourself_ipod",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-horror-hotel",
-   "type": "film",
-   "auto": "archive",
-   "title": "City of the Dead/Horror Hotel",
-   "year": 1960,
-   "by": "Ben Arbeid",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 75,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "College student Nan Barlow visits the village of Whitewood as research for her paper on witchcraft in New England, particularly the case of Elizabeth Selwyn. Her tutor, Professor Alan Driscoll(Lee), recommends the Raven's Inn, run by a Mrs. Newless. Rather unwisely, given the amount of low-hanging fog outside(and against the advice of Mrs. Newless), Nan takes an immediate interest in the basement... You can find…",
-   "src": {
-    "archive": "Horror_Hotel"
-   },
-   "poster": "https://archive.org/services/img/Horror_Hotel",
    "lic": "Domaine public"
   },
   {
@@ -4316,33 +4316,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cc-1914-11-14-tilliespuncturedromance",
-   "type": "film",
-   "auto": "archive",
-   "title": "Charlie Chaplin's \"Tillies Punctured Romance\"",
-   "year": 1914,
-   "by": "Inconnu",
-   "genres": [
-    "Muet",
-    "Romance"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Charlie Chaplin's 33rd Film Released Nov. 14 1914. Tillie's Punctured Romance was the first feature-length comedy film from Keystone Film Company and the Christie Film Company, produced in 1914. A silent film directed by Mack Sennett, the film stars Marie Dressler, Mabel Normand, and Charlie Chaplin, as well as the Keystone Kops. Charlie Chaplin In The Internet Archive…",
-   "src": {
-    "archive": "CC_1914_11_14_TilliesPuncturedRomance"
-   },
-   "poster": "https://archive.org/services/img/CC_1914_11_14_TilliesPuncturedRomance",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cc-1914-02-07-kidsautoraceatvenice",
    "type": "film",
    "auto": "archive",
@@ -4367,6 +4340,61 @@
     "archive": "CC_1914_02_07_KidsAutoRaceAtVenice"
    },
    "poster": "https://archive.org/services/img/CC_1914_02_07_KidsAutoRaceAtVenice",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-theover-the-hillgangridesagain",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Over-the-Hill Gang Rides Again",
+   "year": 1970,
+   "by": "Shelley Hull",
+   "genres": [
+    "Comédie",
+    "Western",
+    "Famille"
+   ],
+   "age": "Tous publics",
+   "min": 73,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "The old-time comrades-in-arms join forces to sober up an old buddy, a down-and-out drunk, and restore his reputation. It´s the only movie where you can see Fred Astaire with a mustache!",
+   "src": {
+    "archive": "TheOver-the-HillGangRidesAgain"
+   },
+   "poster": "https://archive.org/services/img/TheOver-the-HillGangRidesAgain",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-cc-1914-11-14-tilliespuncturedromance",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"Tillies Punctured Romance\"",
+   "year": 1914,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Romance"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplin's 33rd Film Released Nov. 14 1914. Tillie's Punctured Romance was the first feature-length comedy film from Keystone Film Company and the Christie Film Company, produced in 1914. A silent film directed by Mack Sennett, the film stars Marie Dressler, Mabel Normand, and Charlie Chaplin, as well as the Keystone Kops. Charlie Chaplin In The Internet Archive…",
+   "src": {
+    "archive": "CC_1914_11_14_TilliesPuncturedRomance"
+   },
+   "poster": "https://archive.org/services/img/CC_1914_11_14_TilliesPuncturedRomance",
    "lic": "Domaine public"
   },
   {
@@ -4422,31 +4450,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-theover-the-hillgangridesagain",
+   "id": "ar-rock-rock-rock",
    "type": "film",
    "auto": "archive",
-   "title": "The Over-the-Hill Gang Rides Again",
-   "year": 1970,
-   "by": "Shelley Hull",
+   "title": "Rock, Rock, Rock",
+   "year": 1956,
+   "by": "Max Rosenberg",
    "genres": [
-    "Comédie",
-    "Western",
-    "Famille"
+    "Drame"
    ],
    "age": "Tous publics",
-   "min": 73,
-   "art": "family",
+   "min": 85,
+   "art": "drama",
    "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "The old-time comrades-in-arms join forces to sober up an old buddy, a down-and-out drunk, and restore his reputation. It´s the only movie where you can see Fred Astaire with a mustache!",
+   "desc": "Taken from IMDB : A young teenage girl desperately tries to earn enough money to buy a dress for a school rock and roll dance. This early rock and roll feature includes an appearance by disc jockey Alan Freed, and performances by artists including Chuck Berry, LaVern Baker, and Frankie Lymon and the Teenagers",
    "src": {
-    "archive": "TheOver-the-HillGangRidesAgain"
+    "archive": "rock_rock_rock"
    },
-   "poster": "https://archive.org/services/img/TheOver-the-HillGangRidesAgain",
+   "poster": "https://archive.org/services/img/rock_rock_rock",
    "lic": "Domaine public"
   },
   {
@@ -4476,58 +4502,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-sagebrushtrail",
-   "type": "film",
-   "auto": "archive",
-   "title": "Sagebrush Trail",
-   "year": 1933,
-   "by": "Paul Malvern, Trem Carr",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 54,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "Imprisoned for a murder he did not commit, John Brant (John Wayne) escapes and ends up out west where, after giving the local lawmen the slip, he joins up with an outlaw gang. Brant finds out that 'Jones' (Nancy Shubert), one of the outlaws he has become friends with, committed the murder that Brant was sent up for, but has no knowledge that anyone was ever put in jail for his crime.",
-   "src": {
-    "archive": "SagebrushTrail"
-   },
-   "poster": "https://archive.org/services/img/SagebrushTrail",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-rock-rock-rock",
-   "type": "film",
-   "auto": "archive",
-   "title": "Rock, Rock, Rock",
-   "year": 1956,
-   "by": "Max Rosenberg",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 85,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "Taken from IMDB : A young teenage girl desperately tries to earn enough money to buy a dress for a school rock and roll dance. This early rock and roll feature includes an appearance by disc jockey Alan Freed, and performances by artists including Chuck Berry, LaVern Baker, and Frankie Lymon and the Teenagers",
-   "src": {
-    "archive": "rock_rock_rock"
-   },
-   "poster": "https://archive.org/services/img/rock_rock_rock",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-private-snuffy-smith",
    "type": "film",
    "auto": "archive",
@@ -4551,6 +4525,32 @@
     "archive": "private_snuffy_smith"
    },
    "poster": "https://archive.org/services/img/private_snuffy_smith",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-sagebrushtrail",
+   "type": "film",
+   "auto": "archive",
+   "title": "Sagebrush Trail",
+   "year": 1933,
+   "by": "Paul Malvern, Trem Carr",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 54,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Imprisoned for a murder he did not commit, John Brant (John Wayne) escapes and ends up out west where, after giving the local lawmen the slip, he joins up with an outlaw gang. Brant finds out that 'Jones' (Nancy Shubert), one of the outlaws he has become friends with, committed the murder that Brant was sent up for, but has no knowledge that anyone was ever put in jail for his crime.",
+   "src": {
+    "archive": "SagebrushTrail"
+   },
+   "poster": "https://archive.org/services/img/SagebrushTrail",
    "lic": "Domaine public"
   },
   {
@@ -4580,33 +4580,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-gonewiththewest",
-   "type": "film",
-   "auto": "archive",
-   "title": "Gone with the West",
-   "year": 1975,
-   "by": "William Collins",
-   "genres": [
-    "Western",
-    "Action"
-   ],
-   "age": "Tous publics",
-   "min": 92,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "James Caan stars as Jud McGraw, a cowboy unjustly framed for a crime he didn't commit; he partners up with an ethically wronged Native American woman named Little Moon (Stefanie Powers). In response to the ills they have each suffered, the two set off to wreak vengeance on a small western town.",
-   "src": {
-    "archive": "GonewiththeWest"
-   },
-   "poster": "https://archive.org/services/img/GonewiththeWest",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-themostdangerousgame",
    "type": "film",
    "auto": "archive",
@@ -4633,6 +4606,33 @@
     "archive": "TheMostDangerousGame"
    },
    "poster": "https://archive.org/services/img/TheMostDangerousGame",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-gonewiththewest",
+   "type": "film",
+   "auto": "archive",
+   "title": "Gone with the West",
+   "year": 1975,
+   "by": "William Collins",
+   "genres": [
+    "Western",
+    "Action"
+   ],
+   "age": "Tous publics",
+   "min": 92,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "James Caan stars as Jud McGraw, a cowboy unjustly framed for a crime he didn't commit; he partners up with an ethically wronged Native American woman named Little Moon (Stefanie Powers). In response to the ills they have each suffered, the two set off to wreak vengeance on a small western town.",
+   "src": {
+    "archive": "GonewiththeWest"
+   },
+   "poster": "https://archive.org/services/img/GonewiththeWest",
    "lic": "Domaine public"
   },
   {
@@ -4955,33 +4955,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-theluckytexan",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Lucky Texan",
-   "year": 1934,
-   "by": "Paul Malvern",
-   "genres": [
-    "Western",
-    "Romance"
-   ],
-   "age": "Tous publics",
-   "min": 55,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "Jerry Mason (Wayne), a young Texan, and Jake Benson (Hayes), an old rancher, become partners and strike it rich with a gold mine. They then find their lives complicated by bad guys and a woman.",
-   "src": {
-    "archive": "TheLuckyTexan"
-   },
-   "poster": "https://archive.org/services/img/TheLuckyTexan",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-abucketofblood",
    "type": "film",
    "auto": "archive",
@@ -5007,6 +4980,33 @@
     "archive": "ABucketofBlood"
    },
    "poster": "https://archive.org/services/img/ABucketofBlood",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-theluckytexan",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Lucky Texan",
+   "year": 1934,
+   "by": "Paul Malvern",
+   "genres": [
+    "Western",
+    "Romance"
+   ],
+   "age": "Tous publics",
+   "min": 55,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Jerry Mason (Wayne), a young Texan, and Jake Benson (Hayes), an old rancher, become partners and strike it rich with a gold mine. They then find their lives complicated by bad guys and a woman.",
+   "src": {
+    "archive": "TheLuckyTexan"
+   },
+   "poster": "https://archive.org/services/img/TheLuckyTexan",
    "lic": "Domaine public"
   },
   {
@@ -5063,32 +5063,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-thephantomcreeps",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Phantom Creeps",
-   "year": 1939,
-   "by": "Henry MacRae",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 78,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "The Phantom Creeps is everything an old classic B sci-fi is supposed to be. It features Bela Lugosi (as Dr. Zorka), a mad megalomaniac genius with a utility belt and a sack of gadgets that would make Batman and James Bond blush, against a team of CIA-types, a reporter, and local law enforcement. Lugosi hams up a storm and really seems to enjoy himself in this immensely silly role. His somewhat untrustworthy and dull…",
-   "src": {
-    "archive": "ThePhantomCreeps"
-   },
-   "poster": "https://archive.org/services/img/ThePhantomCreeps",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-endoftheworld",
    "type": "film",
    "auto": "archive",
@@ -5114,6 +5088,32 @@
     "archive": "EndoftheWorld"
    },
    "poster": "https://archive.org/services/img/EndoftheWorld",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-thephantomcreeps",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Phantom Creeps",
+   "year": 1939,
+   "by": "Henry MacRae",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 78,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "The Phantom Creeps is everything an old classic B sci-fi is supposed to be. It features Bela Lugosi (as Dr. Zorka), a mad megalomaniac genius with a utility belt and a sack of gadgets that would make Batman and James Bond blush, against a team of CIA-types, a reporter, and local law enforcement. Lugosi hams up a storm and really seems to enjoy himself in this immensely silly role. His somewhat untrustworthy and dull…",
+   "src": {
+    "archive": "ThePhantomCreeps"
+   },
+   "poster": "https://archive.org/services/img/ThePhantomCreeps",
    "lic": "Domaine public"
   },
   {
@@ -5383,6 +5383,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-phantom-planet",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Phantom Planet",
+   "year": 1961,
+   "by": "Fred Gebhardt",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 82,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "A spaceship is drawn towards a planet populated by tiny people where the atmosphere shrinks the astronauts as well. This film was featured on the television program Mystery Science Theater 3000. You can find an MP4 of this film here . You can find out more about this film on its IMDB page .",
+   "src": {
+    "archive": "Phantom_Planet"
+   },
+   "poster": "https://archive.org/services/img/Phantom_Planet",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-doomsdaymachine1972",
    "type": "film",
    "auto": "archive",
@@ -5408,32 +5434,6 @@
     "archive": "DoomsdayMachine1972"
    },
    "poster": "https://archive.org/services/img/DoomsdayMachine1972",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-phantom-planet",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Phantom Planet",
-   "year": 1961,
-   "by": "Fred Gebhardt",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 82,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "A spaceship is drawn towards a planet populated by tiny people where the atmosphere shrinks the astronauts as well. This film was featured on the television program Mystery Science Theater 3000. You can find an MP4 of this film here . You can find out more about this film on its IMDB page .",
-   "src": {
-    "archive": "Phantom_Planet"
-   },
-   "poster": "https://archive.org/services/img/Phantom_Planet",
    "lic": "Domaine public"
   },
   {
@@ -5571,33 +5571,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-paradisecanyon",
-   "type": "film",
-   "auto": "archive",
-   "title": "Paradise Canyon",
-   "year": 1935,
-   "by": "Paul Malvern",
-   "genres": [
-    "Policier",
-    "Western"
-   ],
-   "age": "12+",
-   "min": 52,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "AKA Paradise Ranch Government agent John Wyatt (John Wayne) is searching for a counterfeit ring operating on the Mexican/Arizona border and joins Doc Carter's (Earle Hodgins) traveling medicine show as a sharpshooter.",
-   "src": {
-    "archive": "ParadiseCanyon"
-   },
-   "poster": "https://archive.org/services/img/ParadiseCanyon",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-themagicsword",
    "type": "film",
    "auto": "archive",
@@ -5622,6 +5595,33 @@
     "archive": "TheMagicSword"
    },
    "poster": "https://archive.org/services/img/TheMagicSword",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-paradisecanyon",
+   "type": "film",
+   "auto": "archive",
+   "title": "Paradise Canyon",
+   "year": 1935,
+   "by": "Paul Malvern",
+   "genres": [
+    "Policier",
+    "Western"
+   ],
+   "age": "12+",
+   "min": 52,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "AKA Paradise Ranch Government agent John Wyatt (John Wayne) is searching for a counterfeit ring operating on the Mexican/Arizona border and joins Doc Carter's (Earle Hodgins) traveling medicine show as a sharpshooter.",
+   "src": {
+    "archive": "ParadiseCanyon"
+   },
+   "poster": "https://archive.org/services/img/ParadiseCanyon",
    "lic": "Domaine public"
   },
   {
@@ -5758,6 +5758,32 @@
    "lic": "Domaine public (œuvre de 1922)"
   },
   {
+   "id": "ar-atomagevampire",
+   "type": "film",
+   "auto": "archive",
+   "title": "Atom Age Vampire",
+   "year": 1960,
+   "by": "Mario Fava",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 86,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "After a beauty is mangled in a car accident, a researcher uses a treatment he has created to restore her to her former self. However, the treatment comes with a high price.... This was originialy an Italian film titled \"Seddok, l'erede di Satana\" which was later dubbed into English and retitled \"Atomic Age Vampire\". You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "AtomAgeVampire"
+   },
+   "poster": "https://archive.org/services/img/AtomAgeVampire",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-angelandthebadmanvideoqualityupgrade",
    "type": "film",
    "auto": "archive",
@@ -5808,32 +5834,6 @@
     "archive": "TheGoat"
    },
    "poster": "https://archive.org/services/img/TheGoat",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-atomagevampire",
-   "type": "film",
-   "auto": "archive",
-   "title": "Atom Age Vampire",
-   "year": 1960,
-   "by": "Mario Fava",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 86,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "After a beauty is mangled in a car accident, a researcher uses a treatment he has created to restore her to her former self. However, the treatment comes with a high price.... This was originialy an Italian film titled \"Seddok, l'erede di Satana\" which was later dubbed into English and retitled \"Atomic Age Vampire\". You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "AtomAgeVampire"
-   },
-   "poster": "https://archive.org/services/img/AtomAgeVampire",
    "lic": "Domaine public"
   },
   {
@@ -6376,32 +6376,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-beneath-the-12-mile-reef",
-   "type": "film",
-   "auto": "archive",
-   "title": "Beneath the 12-Mile Reef",
-   "year": 1953,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 100,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page . This film contributed courtesy of SabuCat Productions .",
-   "src": {
-    "archive": "beneath_the_12-mile_reef"
-   },
-   "poster": "https://archive.org/services/img/beneath_the_12-mile_reef",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-theromanorgy",
    "type": "film",
    "auto": "archive",
@@ -6428,30 +6402,57 @@
    "lic": "Creative Commons (by/3.0)"
   },
   {
-   "id": "ar-panorama-ephemera2004",
+   "id": "ar-rogues-tavern",
    "type": "film",
    "auto": "archive",
-   "title": "Panorama Ephemera",
-   "year": 2004,
-   "by": "Rick Prelinger",
+   "title": "Rogue's Tavern",
+   "year": 1936,
+   "by": "Inconnu",
    "genres": [
-    "Historique"
+    "Horreur",
+    "Policier"
    ],
-   "age": "Tous publics",
-   "min": 89,
-   "art": "epic",
+   "age": "12+",
+   "min": 80,
+   "art": "horror",
    "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "PANORAMA EPHEMERA (2004, 89:35 min., color and black and white) is a collage of sequences drawn from a wide variety of ephemeral (industrial, advertising, educational and amateur) films, touring the conflicted landscapes of twentieth-century America. The films' often-skewed visions construct an American history filled with horror and hope, unreeling in familiar and unexpected ways. PANORAMA EPHEMERA focuses on…",
+   "desc": "You can find more information regarding this film on its IMDb page .",
    "src": {
-    "archive": "panorama_ephemera2004"
+    "archive": "rogues_tavern"
    },
-   "poster": "https://archive.org/services/img/panorama_ephemera2004",
-   "lic": "Creative Commons (by-nc-sa/4.0)"
+   "poster": "https://archive.org/services/img/rogues_tavern",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-beneath-the-12-mile-reef",
+   "type": "film",
+   "auto": "archive",
+   "title": "Beneath the 12-Mile Reef",
+   "year": 1953,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 100,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page . This film contributed courtesy of SabuCat Productions .",
+   "src": {
+    "archive": "beneath_the_12-mile_reef"
+   },
+   "poster": "https://archive.org/services/img/beneath_the_12-mile_reef",
+   "lic": "Domaine public"
   },
   {
    "id": "ar-mushandmilk",
@@ -6479,6 +6480,32 @@
    },
    "poster": "https://archive.org/services/img/MushAndMilk",
    "lic": "Domaine public"
+  },
+  {
+   "id": "ar-panorama-ephemera2004",
+   "type": "film",
+   "auto": "archive",
+   "title": "Panorama Ephemera",
+   "year": 2004,
+   "by": "Rick Prelinger",
+   "genres": [
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 89,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "PANORAMA EPHEMERA (2004, 89:35 min., color and black and white) is a collage of sequences drawn from a wide variety of ephemeral (industrial, advertising, educational and amateur) films, touring the conflicted landscapes of twentieth-century America. The films' often-skewed visions construct an American history filled with horror and hope, unreeling in familiar and unexpected ways. PANORAMA EPHEMERA focuses on…",
+   "src": {
+    "archive": "panorama_ephemera2004"
+   },
+   "poster": "https://archive.org/services/img/panorama_ephemera2004",
+   "lic": "Creative Commons (by-nc-sa/4.0)"
   },
   {
    "id": "ar-blackfist",
@@ -6560,19 +6587,17 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-king-of-the-zombies",
+   "id": "ar-drillerkilleruncut1979",
    "type": "film",
    "auto": "archive",
-   "title": "King of the Zombies",
-   "year": 1941,
-   "by": "Lindsley Parsons",
+   "title": "Driller Killer-Uncut",
+   "year": 1979,
+   "by": "Inconnu",
    "genres": [
-    "Horreur",
-    "Comédie",
-    "Policier"
+    "Horreur"
    ],
    "age": "12+",
-   "min": 77,
+   "min": 80,
    "art": "horror",
    "pal": [
     "#2a2f2a",
@@ -6580,11 +6605,11 @@
     "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "Three men in a plane searching the Caribbean for a missing admiral crash-land on an island where voodoo is practiced and zombies roam. They soon find a mansion occupied by a family of Austrian refugees, headed by Dr. Sangre. Dr. Sangre is up to no good, and when he learns of the men's mission they begin to disappear. Stars: Dick Purcell, Joan Woodbury, and Mantan Moreland IMDb Page Wikipedia Page The 688MB MPEG4…",
+   "desc": "An artist slowly loses his mind as he and his two female friends scrape to pay the bills. The punk band downstairs increasingly agitates him, his art dealer is demanding that he complete his big canvas painting as promised, and he gets into fights with his girlfriends. When the dealer laughs at his canvas he snaps, and begins taking it out on the people responsible for his pain and random transients in the manner…",
    "src": {
-    "archive": "King_of_the_Zombies"
+    "archive": "DrillerKillerUncut1979"
    },
-   "poster": "https://archive.org/services/img/King_of_the_Zombies",
+   "poster": "https://archive.org/services/img/DrillerKillerUncut1979",
    "lic": "Domaine public"
   },
   {
@@ -6611,6 +6636,34 @@
     "archive": "Hercules_and_the_Tyrants_of_Babylon"
    },
    "poster": "https://archive.org/services/img/Hercules_and_the_Tyrants_of_Babylon",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-king-of-the-zombies",
+   "type": "film",
+   "auto": "archive",
+   "title": "King of the Zombies",
+   "year": 1941,
+   "by": "Lindsley Parsons",
+   "genres": [
+    "Horreur",
+    "Comédie",
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 77,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Three men in a plane searching the Caribbean for a missing admiral crash-land on an island where voodoo is practiced and zombies roam. They soon find a mansion occupied by a family of Austrian refugees, headed by Dr. Sangre. Dr. Sangre is up to no good, and when he learns of the men's mission they begin to disappear. Stars: Dick Purcell, Joan Woodbury, and Mantan Moreland IMDb Page Wikipedia Page The 688MB MPEG4…",
+   "src": {
+    "archive": "King_of_the_Zombies"
+   },
+   "poster": "https://archive.org/services/img/King_of_the_Zombies",
    "lic": "Domaine public"
   },
   {
@@ -6641,32 +6694,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-hemp-for-victory-1942",
-   "type": "film",
-   "auto": "archive",
-   "title": "Hemp for Victory",
-   "year": 1942,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 13,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "US government propaganda film made during WWII touting the virtues of hemp. The film was aimed at farmers at a time when the miltary was facing a shortage of hemp, it shows how hemp is grown and processed into rope and other products. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "Hemp_for_victory_1942"
-   },
-   "poster": "https://archive.org/services/img/Hemp_for_victory_1942",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-sabotage-1936",
    "type": "film",
    "auto": "archive",
@@ -6694,30 +6721,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-rogues-tavern",
+   "id": "ar-hemp-for-victory-1942",
    "type": "film",
    "auto": "archive",
-   "title": "Rogue's Tavern",
-   "year": 1936,
+   "title": "Hemp for Victory",
+   "year": 1942,
    "by": "Inconnu",
    "genres": [
-    "Horreur",
-    "Policier"
+    "Drame"
    ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
+   "age": "Tous publics",
+   "min": 13,
+   "art": "drama",
    "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
+   "desc": "US government propaganda film made during WWII touting the virtues of hemp. The film was aimed at farmers at a time when the miltary was facing a shortage of hemp, it shows how hemp is grown and processed into rope and other products. You can find more information regarding this film on its IMDb page .",
    "src": {
-    "archive": "rogues_tavern"
+    "archive": "Hemp_for_victory_1942"
    },
-   "poster": "https://archive.org/services/img/rogues_tavern",
+   "poster": "https://archive.org/services/img/Hemp_for_victory_1942",
    "lic": "Domaine public"
   },
   {
@@ -6879,17 +6905,20 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-drillerkilleruncut1979",
+   "id": "ar-howawfulaboutallan",
    "type": "film",
    "auto": "archive",
-   "title": "Driller Killer-Uncut",
-   "year": 1979,
-   "by": "Inconnu",
+   "title": "How Awful About Allan",
+   "year": 1970,
+   "by": "George Edwards, Aaron Spelling",
    "genres": [
-    "Horreur"
+    "Horreur",
+    "Policier",
+    "Thriller",
+    "Drame"
    ],
    "age": "12+",
-   "min": 80,
+   "min": 73,
    "art": "horror",
    "pal": [
     "#2a2f2a",
@@ -6897,11 +6926,11 @@
     "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "An artist slowly loses his mind as he and his two female friends scrape to pay the bills. The punk band downstairs increasingly agitates him, his art dealer is demanding that he complete his big canvas painting as promised, and he gets into fights with his girlfriends. When the dealer laughs at his canvas he snaps, and begins taking it out on the people responsible for his pain and random transients in the manner…",
+   "desc": "Allan (Anthony Perkins) is blamed for an accidental fire that killed his father (Kent Smith), disfigured his sister (Julie Harris) and landed him in an institution. Eight months later, partially blind and guilt-stricken, he's let out of an institution and rents a room from his estranged sibling in an effort to put his life back together, but someone is out for revenge and wants to drive him crazy.",
    "src": {
-    "archive": "DrillerKillerUncut1979"
+    "archive": "HowAwfulAboutAllan"
    },
-   "poster": "https://archive.org/services/img/DrillerKillerUncut1979",
+   "poster": "https://archive.org/services/img/HowAwfulAboutAllan",
    "lic": "Domaine public"
   },
   {
@@ -6928,6 +6957,32 @@
     "archive": "GulliversTravels720p_652"
    },
    "poster": "https://archive.org/services/img/GulliversTravels720p_652",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-attack-from-space",
+   "type": "film",
+   "auto": "archive",
+   "title": "Attack From Space",
+   "year": 1959,
+   "by": "Inconnu",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "From IMDb: Benevolent aliens from the planet Emerald send superhero Starman to protect Earth from invasion by an evil alien race called the Spherions. When Starman arrives on Earth, he discovers a conspiracy involving Earth's top scientists, and he must root out the traitors and also stop the impending alien invasion.",
+   "src": {
+    "archive": "Attack_From_Space"
+   },
+   "poster": "https://archive.org/services/img/Attack_From_Space",
    "lic": "Domaine public"
   },
   {
@@ -6986,32 +7041,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-attack-from-space",
-   "type": "film",
-   "auto": "archive",
-   "title": "Attack From Space",
-   "year": 1959,
-   "by": "Inconnu",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "From IMDb: Benevolent aliens from the planet Emerald send superhero Starman to protect Earth from invasion by an evil alien race called the Spherions. When Starman arrives on Earth, he discovers a conspiracy involving Earth's top scientists, and he must root out the traitors and also stop the impending alien invasion.",
-   "src": {
-    "archive": "Attack_From_Space"
-   },
-   "poster": "https://archive.org/services/img/Attack_From_Space",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-lady-x",
    "type": "film",
    "auto": "archive",
@@ -7065,33 +7094,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-silent-jugendspiele-aka-games-of-youth",
-   "type": "film",
-   "auto": "archive",
-   "title": "Jugendspiele AKA Games of Youth",
-   "year": 1906,
-   "by": "Johann Schwarzer",
-   "genres": [
-    "Muet",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Film libre de droits, version intégrale.",
-   "src": {
-    "archive": "silent-jugendspiele-aka-games-of-youth"
-   },
-   "poster": "https://archive.org/services/img/silent-jugendspiele-aka-games-of-youth",
-   "lic": "Domaine public (œuvre de 1906)"
-  },
-  {
    "id": "ar-themanfromutah",
    "type": "film",
    "auto": "archive",
@@ -7116,35 +7118,6 @@
     "archive": "TheManFromUtah"
    },
    "poster": "https://archive.org/services/img/TheManFromUtah",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-howawfulaboutallan",
-   "type": "film",
-   "auto": "archive",
-   "title": "How Awful About Allan",
-   "year": 1970,
-   "by": "George Edwards, Aaron Spelling",
-   "genres": [
-    "Horreur",
-    "Policier",
-    "Thriller",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 73,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Allan (Anthony Perkins) is blamed for an accidental fire that killed his father (Kent Smith), disfigured his sister (Julie Harris) and landed him in an institution. Eight months later, partially blind and guilt-stricken, he's let out of an institution and rents a room from his estranged sibling in an effort to put his life back together, but someone is out for revenge and wants to drive him crazy.",
-   "src": {
-    "archive": "HowAwfulAboutAllan"
-   },
-   "poster": "https://archive.org/services/img/HowAwfulAboutAllan",
    "lic": "Domaine public"
   },
   {
@@ -7200,6 +7173,33 @@
    },
    "poster": "https://archive.org/services/img/BlondeIce1948",
    "lic": "Domaine public"
+  },
+  {
+   "id": "ar-silent-jugendspiele-aka-games-of-youth",
+   "type": "film",
+   "auto": "archive",
+   "title": "Jugendspiele AKA Games of Youth",
+   "year": 1906,
+   "by": "Johann Schwarzer",
+   "genres": [
+    "Muet",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Film libre de droits, version intégrale.",
+   "src": {
+    "archive": "silent-jugendspiele-aka-games-of-youth"
+   },
+   "poster": "https://archive.org/services/img/silent-jugendspiele-aka-games-of-youth",
+   "lic": "Domaine public (œuvre de 1906)"
   },
   {
    "id": "ar-jamaica-inn",
@@ -7359,6 +7359,58 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-phantom-from-space",
+   "type": "film",
+   "auto": "archive",
+   "title": "Phantom From Space",
+   "year": 1953,
+   "by": "W. Lee Wilder",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "From IMDb: An alien being lands in Santa Monica. Killing two people who attacked him due to the menacing appearance of his spacesuit, the creature takes it off while being pursued by government authorities, revealing himself to be invisible",
+   "src": {
+    "archive": "Phantom_From_Space"
+   },
+   "poster": "https://archive.org/services/img/Phantom_From_Space",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-american-empire",
+   "type": "film",
+   "auto": "archive",
+   "title": "American Empire",
+   "year": 1942,
+   "by": "Inconnu",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "american_empire"
+   },
+   "poster": "https://archive.org/services/img/american_empire",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-hot-rod-girl-1956",
    "type": "film",
    "auto": "archive",
@@ -7411,58 +7463,6 @@
     "archive": "UnknownWorld"
    },
    "poster": "https://archive.org/services/img/UnknownWorld",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-american-empire",
-   "type": "film",
-   "auto": "archive",
-   "title": "American Empire",
-   "year": 1942,
-   "by": "Inconnu",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "american_empire"
-   },
-   "poster": "https://archive.org/services/img/american_empire",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-phantom-from-space",
-   "type": "film",
-   "auto": "archive",
-   "title": "Phantom From Space",
-   "year": 1953,
-   "by": "W. Lee Wilder",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "From IMDb: An alien being lands in Santa Monica. Killing two people who attacked him due to the menacing appearance of his spacesuit, the creature takes it off while being pursued by government authorities, revealing himself to be invisible",
-   "src": {
-    "archive": "Phantom_From_Space"
-   },
-   "poster": "https://archive.org/services/img/Phantom_From_Space",
    "lic": "Domaine public"
   },
   {
@@ -7600,32 +7600,6 @@
    "lic": "Creative Commons (by-nc-nd/2.5)"
   },
   {
-   "id": "ar-the-wasp-women",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Wasp Woman",
-   "year": 1960,
-   "by": "Roger Corman",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 73,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "A beautiful woman by day - a lusting queen wasp by night. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "The_Wasp_Women"
-   },
-   "poster": "https://archive.org/services/img/The_Wasp_Women",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-phantom-ship",
    "type": "film",
    "auto": "archive",
@@ -7651,6 +7625,32 @@
     "archive": "phantom_ship"
    },
    "poster": "https://archive.org/services/img/phantom_ship",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-the-wasp-women",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Wasp Woman",
+   "year": 1960,
+   "by": "Roger Corman",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 73,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "A beautiful woman by day - a lusting queen wasp by night. You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "The_Wasp_Women"
+   },
+   "poster": "https://archive.org/services/img/The_Wasp_Women",
    "lic": "Domaine public"
   },
   {
@@ -7707,32 +7707,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-thechase",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Chase",
-   "year": 1946,
-   "by": "Seymour Nebenzal, Eugene Frenke",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 86,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "Returning a lost wallet gains unemployed veteran Chuck Scott (Robert Cummings) a job as chauffeur to Eddie Roman (Steve Cochran), a seeming gangster whose enemies have a way of meeting violent ends. The job proves nerve-wracking, and soon Chuck finds himself pledged to help Eddie's lovely, fearful, prisoner-wife Lorna (Michèle Morgan) to escape. The result leaves Chuck caught like a rat in a trap, vainly seeking a…",
-   "src": {
-    "archive": "TheChase_"
-   },
-   "poster": "https://archive.org/services/img/TheChase_",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-rocky-mountain-mystery-1935",
    "type": "film",
    "auto": "archive",
@@ -7757,6 +7731,32 @@
     "archive": "Rocky_Mountain_Mystery_1935"
    },
    "poster": "https://archive.org/services/img/Rocky_Mountain_Mystery_1935",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-thechase",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Chase",
+   "year": 1946,
+   "by": "Seymour Nebenzal, Eugene Frenke",
+   "genres": [
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 86,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "Returning a lost wallet gains unemployed veteran Chuck Scott (Robert Cummings) a job as chauffeur to Eddie Roman (Steve Cochran), a seeming gangster whose enemies have a way of meeting violent ends. The job proves nerve-wracking, and soon Chuck finds himself pledged to help Eddie's lovely, fearful, prisoner-wife Lorna (Michèle Morgan) to escape. The result leaves Chuck caught like a rat in a trap, vainly seeking a…",
+   "src": {
+    "archive": "TheChase_"
+   },
+   "poster": "https://archive.org/services/img/TheChase_",
    "lic": "Domaine public"
   },
   {
@@ -7814,33 +7814,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-kansascityconfidencial",
-   "type": "film",
-   "auto": "archive",
-   "title": "Kansas City Confidential",
-   "year": 1952,
-   "by": "Edward Small",
-   "genres": [
-    "Policier",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 99,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "Four robbers hold up an armored truck getting away with over a million dollars in cash. Joe Rolfe (John Payne), a down-on-his-luck flower delivery truck driver is accused of being involved and is beaten up by the local police. Released due to lack of evidence, Joe, following the clues to a Mexican resort, decides to look for the men who set him up and get revenge.",
-   "src": {
-    "archive": "kansascityconfidencial"
-   },
-   "poster": "https://archive.org/services/img/kansascityconfidencial",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-nothingsacred",
    "type": "film",
    "auto": "archive",
@@ -7866,6 +7839,33 @@
     "archive": "NothingSacred"
    },
    "poster": "https://archive.org/services/img/NothingSacred",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-kansascityconfidencial",
+   "type": "film",
+   "auto": "archive",
+   "title": "Kansas City Confidential",
+   "year": 1952,
+   "by": "Edward Small",
+   "genres": [
+    "Policier",
+    "Drame"
+   ],
+   "age": "12+",
+   "min": 99,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "Four robbers hold up an armored truck getting away with over a million dollars in cash. Joe Rolfe (John Payne), a down-on-his-luck flower delivery truck driver is accused of being involved and is beaten up by the local police. Released due to lack of evidence, Joe, following the clues to a Mexican resort, decides to look for the men who set him up and get revenge.",
+   "src": {
+    "archive": "kansascityconfidencial"
+   },
+   "poster": "https://archive.org/services/img/kansascityconfidencial",
    "lic": "Domaine public"
   },
   {
@@ -8001,32 +8001,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-invasionofthebeegirlswidescreenqualityup",
-   "type": "film",
-   "auto": "archive",
-   "title": "INVASION OF THE BEE GIRLS widescreen & quality upgrade.",
-   "year": 1930,
-   "by": "Fred Weintraub",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 85,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "This is the original widescreen print, which is significantly sharper than the 4:3 print here at IA. According to IMDB this version also is in the public domain. Anyway, how could you not like a movie with dialog like this: \"We balled and we balled and we balled, until he dropped dead.\" Besides, there are many happy endings, and it gives a whole new meaning to, \"What's the buzz?\" Directed by Denis Sanders. Released…",
-   "src": {
-    "archive": "InvasionOfTheBeeGirlsWidescreenQualityUpgrade"
-   },
-   "poster": "https://archive.org/services/img/InvasionOfTheBeeGirlsWidescreenQualityUpgrade",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-topper-returns-41",
    "type": "film",
    "auto": "archive",
@@ -8084,6 +8058,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-invasionofthebeegirlswidescreenqualityup",
+   "type": "film",
+   "auto": "archive",
+   "title": "INVASION OF THE BEE GIRLS widescreen & quality upgrade.",
+   "year": 1930,
+   "by": "Fred Weintraub",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 85,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "This is the original widescreen print, which is significantly sharper than the 4:3 print here at IA. According to IMDB this version also is in the public domain. Anyway, how could you not like a movie with dialog like this: \"We balled and we balled and we balled, until he dropped dead.\" Besides, there are many happy endings, and it gives a whole new meaning to, \"What's the buzz?\" Directed by Denis Sanders. Released…",
+   "src": {
+    "archive": "InvasionOfTheBeeGirlsWidescreenQualityUpgrade"
+   },
+   "poster": "https://archive.org/services/img/InvasionOfTheBeeGirlsWidescreenQualityUpgrade",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-mesaoflostwomen",
    "type": "film",
    "auto": "archive",
@@ -8138,6 +8138,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-theproudandthedamned-201511",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Proud and the Damned",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "This film has fallen into the Public Domain.",
+   "src": {
+    "archive": "TheProudandtheDamned_201511"
+   },
+   "poster": "https://archive.org/services/img/TheProudandtheDamned_201511",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-nancy-drew-reporter",
    "type": "film",
    "auto": "archive",
@@ -8162,32 +8188,6 @@
     "archive": "nancy_drew_reporter"
    },
    "poster": "https://archive.org/services/img/nancy_drew_reporter",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-theproudandthedamned-201511",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Proud and the Damned",
-   "year": 1930,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "This film has fallen into the Public Domain.",
-   "src": {
-    "archive": "TheProudandtheDamned_201511"
-   },
-   "poster": "https://archive.org/services/img/TheProudandtheDamned_201511",
    "lic": "Domaine public"
   },
   {
@@ -8244,32 +8244,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-publicdomainjollyfilmjosephandhisbrethre",
-   "type": "film",
-   "auto": "archive",
-   "title": "Joseph and His Brethren",
-   "year": 1960,
-   "by": "Luigi Carpentieri and Ermanno Donati",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 103,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "Tthe biblical story of Joseph sold into slavery by his jealous brothers and his rise from slave to vizier in the Egypt of the Pharaohs.",
-   "src": {
-    "archive": "PublicDomainJollyFilmJosephandHisBrethren"
-   },
-   "poster": "https://archive.org/services/img/PublicDomainJollyFilmJosephandHisBrethren",
-   "lic": "Creative Commons (by/3.0)"
-  },
-  {
    "id": "ar-the-star-packer",
    "type": "film",
    "auto": "archive",
@@ -8298,31 +8272,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-battleofbloodisland",
+   "id": "ar-publicdomainjollyfilmjosephandhisbrethre",
    "type": "film",
    "auto": "archive",
-   "title": "Battle of Blood Island",
+   "title": "Joseph and His Brethren",
    "year": 1960,
-   "by": "Stanley Bickman",
+   "by": "Luigi Carpentieri and Ermanno Donati",
    "genres": [
-    "Historique",
     "Drame"
    ],
    "age": "Tous publics",
-   "min": 71,
-   "art": "epic",
+   "min": 103,
+   "art": "drama",
    "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "Two American GIs are the only survivors of a unit wiped out in a battle with Japanese troops on an isolated island. The two, who don't like each other, find try to put aside their differences in order to evade the Japanese and survive.",
+   "desc": "Tthe biblical story of Joseph sold into slavery by his jealous brothers and his rise from slave to vizier in the Egypt of the Pharaohs.",
    "src": {
-    "archive": "BattleofBloodIsland"
+    "archive": "PublicDomainJollyFilmJosephandHisBrethren"
    },
-   "poster": "https://archive.org/services/img/BattleofBloodIsland",
-   "lic": "Domaine public"
+   "poster": "https://archive.org/services/img/PublicDomainJollyFilmJosephandHisBrethren",
+   "lic": "Creative Commons (by/3.0)"
   },
   {
    "id": "ar-publicdomainthelastofthemohicans",
@@ -8349,6 +8322,33 @@
     "archive": "PublicdomainTheLastoftheMohicans"
    },
    "poster": "https://archive.org/services/img/PublicdomainTheLastoftheMohicans",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-battleofbloodisland",
+   "type": "film",
+   "auto": "archive",
+   "title": "Battle of Blood Island",
+   "year": 1960,
+   "by": "Stanley Bickman",
+   "genres": [
+    "Historique",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 71,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "Two American GIs are the only survivors of a unit wiped out in a battle with Japanese troops on an isolated island. The two, who don't like each other, find try to put aside their differences in order to evade the Japanese and survive.",
+   "src": {
+    "archive": "BattleofBloodIsland"
+   },
+   "poster": "https://archive.org/services/img/BattleofBloodIsland",
    "lic": "Domaine public"
   },
   {
@@ -8435,32 +8435,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-the-snow-queen-1959-animation",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Snow Queen (Animation)",
-   "year": 1959,
-   "by": "All-Union Animated Cartoon Film Studios",
-   "genres": [
-    "Animation"
-   ],
-   "age": "Tous publics",
-   "min": 68,
-   "art": "meadow",
-   "pal": [
-    "#7ed957",
-    "#2a7a3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "1959 US dubbed version of the classic 1957 animated Russian film Snezhnaya koroleva. This version features the very sentimental Christmas introduction by Art Linkletter. Features the voices of Sandra Dee, Louise Arthur, Tommy Kirk and Paul Frees. Based on a story by Hans Christian Andersen.",
-   "src": {
-    "archive": "the_snow_queen_1959_animation"
-   },
-   "poster": "https://archive.org/services/img/the_snow_queen_1959_animation",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-the-sadist",
    "type": "film",
    "auto": "archive",
@@ -8484,6 +8458,32 @@
     "archive": "The_Sadist"
    },
    "poster": "https://archive.org/services/img/The_Sadist",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-the-snow-queen-1959-animation",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Snow Queen (Animation)",
+   "year": 1959,
+   "by": "All-Union Animated Cartoon Film Studios",
+   "genres": [
+    "Animation"
+   ],
+   "age": "Tous publics",
+   "min": 68,
+   "art": "meadow",
+   "pal": [
+    "#7ed957",
+    "#2a7a3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "1959 US dubbed version of the classic 1957 animated Russian film Snezhnaya koroleva. This version features the very sentimental Christmas introduction by Art Linkletter. Features the voices of Sandra Dee, Louise Arthur, Tommy Kirk and Paul Frees. Based on a story by Hans Christian Andersen.",
+   "src": {
+    "archive": "the_snow_queen_1959_animation"
+   },
+   "poster": "https://archive.org/services/img/the_snow_queen_1959_animation",
    "lic": "Domaine public"
   },
   {
@@ -8859,32 +8859,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-drums-in-the-deep-south",
-   "type": "film",
-   "auto": "archive",
-   "title": "Drums in the Deep South",
-   "year": 1951,
-   "by": "Inconnu",
-   "genres": [
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 86,
-   "art": "epic",
-   "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
-   ],
-   "tagline": "",
-   "desc": "A small Confederate unit is ordered to prevent the passage of Federal trains for as long as possible. The IMDB entry is here . (The video is interlaced in the MPEG2 file. If viewing with VLC, deinterlace with menu-path Video/Deinterlace/Blend.)",
-   "src": {
-    "archive": "Drums_in_the_Deep_South"
-   },
-   "poster": "https://archive.org/services/img/Drums_in_the_Deep_South",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-theincrediblepetrifiedworld",
    "type": "film",
    "auto": "archive",
@@ -8910,6 +8884,32 @@
     "archive": "TheIncrediblePetrifiedWorld"
    },
    "poster": "https://archive.org/services/img/TheIncrediblePetrifiedWorld",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-drums-in-the-deep-south",
+   "type": "film",
+   "auto": "archive",
+   "title": "Drums in the Deep South",
+   "year": 1951,
+   "by": "Inconnu",
+   "genres": [
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 86,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "A small Confederate unit is ordered to prevent the passage of Federal trains for as long as possible. The IMDB entry is here . (The video is interlaced in the MPEG2 file. If viewing with VLC, deinterlace with menu-path Video/Deinterlace/Blend.)",
+   "src": {
+    "archive": "Drums_in_the_Deep_South"
+   },
+   "poster": "https://archive.org/services/img/Drums_in_the_Deep_South",
    "lic": "Domaine public"
   },
   {
@@ -8993,6 +8993,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-daughter-of-horror",
+   "type": "film",
+   "auto": "archive",
+   "title": "Daughter of Horror",
+   "year": 1955,
+   "by": "John Parker",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 54,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Also known as Dementia. You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "daughter_of_horror"
+   },
+   "poster": "https://archive.org/services/img/daughter_of_horror",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-the-second-woman",
    "type": "film",
    "auto": "archive",
@@ -9020,30 +9046,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-daughter-of-horror",
+   "id": "ar-diaryofanudistwidescreen",
    "type": "film",
    "auto": "archive",
-   "title": "Daughter of Horror",
-   "year": 1955,
-   "by": "John Parker",
+   "title": "Diary Of A Nudist (widescreen)",
+   "year": 2015,
+   "by": "NoseSilo",
    "genres": [
-    "Horreur"
+    "Drame"
    ],
-   "age": "12+",
-   "min": 54,
-   "art": "horror",
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
    "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "Also known as Dementia. You can find more information regarding this film on its IMDb page .",
+   "desc": "1961 directed by Dorish Wishman starring Davee Decker and Norman Kasserly. It’s 1961 and eveyone’s taking it off at the Sunny Palms Lodge. An outraged newspaper editor sends his ace reporter undercover to discover the seedy activities of these brazen wantons.",
    "src": {
-    "archive": "daughter_of_horror"
+    "archive": "DiaryOfANudistwidescreen"
    },
-   "poster": "https://archive.org/services/img/daughter_of_horror",
-   "lic": "Domaine public"
+   "poster": "https://archive.org/services/img/DiaryOfANudistwidescreen",
+   "lic": "Creative Commons (by-nc/4.0)"
   },
   {
    "id": "ar-heartbeat",
@@ -9096,32 +9122,6 @@
    },
    "poster": "https://archive.org/services/img/KingSolomonsMines1937",
    "lic": "Domaine public"
-  },
-  {
-   "id": "ar-diaryofanudistwidescreen",
-   "type": "film",
-   "auto": "archive",
-   "title": "Diary Of A Nudist (widescreen)",
-   "year": 2015,
-   "by": "NoseSilo",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "1961 directed by Dorish Wishman starring Davee Decker and Norman Kasserly. It’s 1961 and eveyone’s taking it off at the Sunny Palms Lodge. An outraged newspaper editor sends his ace reporter undercover to discover the seedy activities of these brazen wantons.",
-   "src": {
-    "archive": "DiaryOfANudistwidescreen"
-   },
-   "poster": "https://archive.org/services/img/DiaryOfANudistwidescreen",
-   "lic": "Creative Commons (by-nc/4.0)"
   },
   {
    "id": "ar-lil-abner",
@@ -9206,6 +9206,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-terrorbynight1946",
+   "type": "film",
+   "auto": "archive",
+   "title": "Terror By Night",
+   "year": 1946,
+   "by": "Roy William Neill",
+   "genres": [
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 57,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "In the thirteenth Rathbone/Bruce adventure, Holmes and Watson are charged with guarding a priceless diamond \"The Star of Rhodesia\" as it journeys to Scotland by train. There are all manner of weird and unusual passengers to contend with as well as a few menacing villains including the notorious Col Sebastian Moran. Copyright Status: PUBLIC DOMAIN Registered for copyright under LP182 on 8 Feb 1946. TERROR BY NIGHT.…",
+   "src": {
+    "archive": "TerrorByNight1946"
+   },
+   "poster": "https://archive.org/services/img/TerrorByNight1946",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-calvary",
    "type": "film",
    "auto": "archive",
@@ -9230,32 +9256,6 @@
     "archive": "calvary"
    },
    "poster": "https://archive.org/services/img/calvary",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-terrorbynight1946",
-   "type": "film",
-   "auto": "archive",
-   "title": "Terror By Night",
-   "year": 1946,
-   "by": "Roy William Neill",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 57,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "In the thirteenth Rathbone/Bruce adventure, Holmes and Watson are charged with guarding a priceless diamond \"The Star of Rhodesia\" as it journeys to Scotland by train. There are all manner of weird and unusual passengers to contend with as well as a few menacing villains including the notorious Col Sebastian Moran. Copyright Status: PUBLIC DOMAIN Registered for copyright under LP182 on 8 Feb 1946. TERROR BY NIGHT.…",
-   "src": {
-    "archive": "TerrorByNight1946"
-   },
-   "poster": "https://archive.org/services/img/TerrorByNight1946",
    "lic": "Domaine public"
   },
   {
@@ -9366,34 +9366,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-hisgirlfriday-1940",
-   "type": "film",
-   "auto": "archive",
-   "title": "His Girl Friday - 1940",
-   "year": 1940,
-   "by": "Inconnu",
-   "genres": [
-    "Comédie",
-    "Romance",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 88,
-   "art": "family",
-   "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "His Girl Friday is a 1940 American comedy film directed by Howard Hawks starring Cary Grant, Rosalind Russell and Ralph Bellamy. Walter Burns (Cary Grant) is a newspaper editor who learns his ex-wife is about to marry a bland insurance man and settle down to a quiet life. Walter determines to sabotage these plans and uses every trick in the book to keep his ex-wife from remarrying. This movie is public domain.…",
-   "src": {
-    "archive": "HisGirlFriday-1940"
-   },
-   "poster": "https://archive.org/services/img/HisGirlFriday-1940",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-the-green-glove",
    "type": "film",
    "auto": "archive",
@@ -9448,6 +9420,34 @@
     "archive": "Pygmalion"
    },
    "poster": "https://archive.org/services/img/Pygmalion",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-hisgirlfriday-1940",
+   "type": "film",
+   "auto": "archive",
+   "title": "His Girl Friday - 1940",
+   "year": 1940,
+   "by": "Inconnu",
+   "genres": [
+    "Comédie",
+    "Romance",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 88,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "His Girl Friday is a 1940 American comedy film directed by Howard Hawks starring Cary Grant, Rosalind Russell and Ralph Bellamy. Walter Burns (Cary Grant) is a newspaper editor who learns his ex-wife is about to marry a bland insurance man and settle down to a quiet life. Walter determines to sabotage these plans and uses every trick in the book to keep his ex-wife from remarrying. This movie is public domain.…",
+   "src": {
+    "archive": "HisGirlFriday-1940"
+   },
+   "poster": "https://archive.org/services/img/HisGirlFriday-1940",
    "lic": "Domaine public"
   },
   {
@@ -9611,32 +9611,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cc-1916-05-27-police",
-   "type": "film",
-   "auto": "archive",
-   "title": "Charlie Chaplin's \"Police\"",
-   "year": 1916,
-   "by": "Inconnu",
-   "genres": [
-    "Muet"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Charlie Chaplin's 49th Film Released May 27 1916 Police was Charlie Chaplin's 14th released film from Essanay. It was made at the Majestic Studio in Los Angeles. Charlie playing an ex-convict finds life on the outside not to his liking and leads him to breaking into a home with another thief (Wesley Ruggles). Edna Purviance plays the girl living in the home who tries to change him. Charlie Chaplin In The Internet…",
-   "src": {
-    "archive": "CC_1916_05_27_Police"
-   },
-   "poster": "https://archive.org/services/img/CC_1916_05_27_Police",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-vengeancevalley",
    "type": "film",
    "auto": "archive",
@@ -9660,6 +9634,32 @@
     "archive": "VengeanceValley"
    },
    "poster": "https://archive.org/services/img/VengeanceValley",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-cc-1916-05-27-police",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"Police\"",
+   "year": 1916,
+   "by": "Inconnu",
+   "genres": [
+    "Muet"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplin's 49th Film Released May 27 1916 Police was Charlie Chaplin's 14th released film from Essanay. It was made at the Majestic Studio in Los Angeles. Charlie playing an ex-convict finds life on the outside not to his liking and leads him to breaking into a home with another thief (Wesley Ruggles). Edna Purviance plays the girl living in the home who tries to change him. Charlie Chaplin In The Internet…",
+   "src": {
+    "archive": "CC_1916_05_27_Police"
+   },
+   "poster": "https://archive.org/services/img/CC_1916_05_27_Police",
    "lic": "Domaine public"
   },
   {
@@ -9743,6 +9743,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-thecorpsevanishes",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Corpse Vanishes",
+   "year": 1942,
+   "by": "Sam Katzman and Jack Dietz, Banner Productions",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 63,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "A newspaper reporter begins to investigate after a series of brides die suddenly during their wedding. Her quest leads her to the secret of eternal youth and almost gets her killed. You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "TheCorpseVanishes"
+   },
+   "poster": "https://archive.org/services/img/TheCorpseVanishes",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-mark-of-the-avenger-1938",
    "type": "film",
    "auto": "archive",
@@ -9767,32 +9793,6 @@
     "archive": "mark_of_the_avenger_1938"
    },
    "poster": "https://archive.org/services/img/mark_of_the_avenger_1938",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-thecorpsevanishes",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Corpse Vanishes",
-   "year": 1942,
-   "by": "Sam Katzman and Jack Dietz, Banner Productions",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 63,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "A newspaper reporter begins to investigate after a series of brides die suddenly during their wedding. Her quest leads her to the secret of eternal youth and almost gets her killed. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "TheCorpseVanishes"
-   },
-   "poster": "https://archive.org/services/img/TheCorpseVanishes",
    "lic": "Domaine public"
   },
   {
@@ -10036,32 +10036,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-seductionerotikon1929",
-   "type": "film",
-   "auto": "archive",
-   "title": "\"Seduction\" [\"Erotikon\"]",
-   "year": 1929,
-   "by": "Gustav Machaty",
-   "genres": [
-    "Muet"
-   ],
-   "age": "Tous publics",
-   "min": 84,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Four years before Czech director Gustav Machaty produced \"Ecstasy\" [\"Ekstase\"] [1933] [ ], \"Seduction\" [\"Erotikon\"] hit the screens. IMDb reviewer ackstasis wrote... 'Erotikon (1929)' was released just as the arrival of \"talkies\" was stifling (at least temporarily) the artistry out of cinema, and it's one of the most lusciously-photographed films of its era. Czech director Gustav Machaty blends melodrama with…",
-   "src": {
-    "archive": "seductionerotikon1929"
-   },
-   "poster": "https://archive.org/services/img/seductionerotikon1929",
-   "lic": "Domaine public (œuvre de 1929)"
-  },
-  {
    "id": "ar-fog-island-1945",
    "type": "film",
    "auto": "archive",
@@ -10089,6 +10063,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-seductionerotikon1929",
+   "type": "film",
+   "auto": "archive",
+   "title": "\"Seduction\" [\"Erotikon\"]",
+   "year": 1929,
+   "by": "Gustav Machaty",
+   "genres": [
+    "Muet"
+   ],
+   "age": "Tous publics",
+   "min": 84,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Four years before Czech director Gustav Machaty produced \"Ecstasy\" [\"Ekstase\"] [1933] [ ], \"Seduction\" [\"Erotikon\"] hit the screens. IMDb reviewer ackstasis wrote... 'Erotikon (1929)' was released just as the arrival of \"talkies\" was stifling (at least temporarily) the artistry out of cinema, and it's one of the most lusciously-photographed films of its era. Czech director Gustav Machaty blends melodrama with…",
+   "src": {
+    "archive": "seductionerotikon1929"
+   },
+   "poster": "https://archive.org/services/img/seductionerotikon1929",
+   "lic": "Domaine public (œuvre de 1929)"
+  },
+  {
    "id": "ar-whistle-stop",
    "type": "film",
    "auto": "archive",
@@ -10113,6 +10113,32 @@
     "archive": "Whistle_Stop"
    },
    "poster": "https://archive.org/services/img/Whistle_Stop",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-revengeofthevirgins",
+   "type": "film",
+   "auto": "archive",
+   "title": "Revenge of the Virgins",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Bizarre nudie-cutie western from 1959. It appears to be without copyright notice and no renewal is listed, so it's doubly PD.",
+   "src": {
+    "archive": "RevengeOfTheVirgins"
+   },
+   "poster": "https://archive.org/services/img/RevengeOfTheVirgins",
    "lic": "Domaine public"
   },
   {
@@ -10144,30 +10170,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-revengeofthevirgins",
+   "id": "ar-fluegelschlagen",
    "type": "film",
    "auto": "archive",
-   "title": "Revenge of the Virgins",
-   "year": 1930,
-   "by": "Inconnu",
+   "title": "1975 Flügelschlagen (wing flapping)",
+   "year": 1975,
+   "by": "Lutz Mommartz",
    "genres": [
-    "Western"
+    "Drame"
    ],
    "age": "Tous publics",
    "min": 80,
-   "art": "western",
+   "art": "drama",
    "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "Bizarre nudie-cutie western from 1959. It appears to be without copyright notice and no renewal is listed, so it's doubly PD.",
+   "desc": "With Margret Gloddek and Ingrid Lutz Der author and his partners. Multiple relationship as a way of life. The entire trilogy: 1976 Flügelschlagen (Wing flapping) Trilogie 1, 16 min 1978 Mehr als Zwei (More than two) Trilogie 2, 16:45 min 1979 Schattenkur (Cure of shadows) Trilogie 3, 15 min",
    "src": {
-    "archive": "RevengeOfTheVirgins"
+    "archive": "FLUEGELSCHLAGEN"
    },
-   "poster": "https://archive.org/services/img/RevengeOfTheVirgins",
-   "lic": "Domaine public"
+   "poster": "https://archive.org/services/img/FLUEGELSCHLAGEN",
+   "lic": "Creative Commons (by-nc-sa/4.0)"
   },
   {
    "id": "ar-port-of-new-york",
@@ -10222,32 +10248,6 @@
    },
    "poster": "https://archive.org/services/img/Hercules_Against_the_Moon_Men",
    "lic": "Domaine public"
-  },
-  {
-   "id": "ar-fluegelschlagen",
-   "type": "film",
-   "auto": "archive",
-   "title": "1975 Flügelschlagen (wing flapping)",
-   "year": 1975,
-   "by": "Lutz Mommartz",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "With Margret Gloddek and Ingrid Lutz Der author and his partners. Multiple relationship as a way of life. The entire trilogy: 1976 Flügelschlagen (Wing flapping) Trilogie 1, 16 min 1978 Mehr als Zwei (More than two) Trilogie 2, 16:45 min 1979 Schattenkur (Cure of shadows) Trilogie 3, 15 min",
-   "src": {
-    "archive": "FLUEGELSCHLAGEN"
-   },
-   "poster": "https://archive.org/services/img/FLUEGELSCHLAGEN",
-   "lic": "Creative Commons (by-nc-sa/4.0)"
   },
   {
    "id": "ar-great-commandment",
@@ -10356,32 +10356,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-the-mystery-of-mr-wong",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Mystery of Mr. Wong",
-   "year": 1939,
-   "by": "Inconnu",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "From IMDb : The second in the series of Mr. Wong features starring Boris Karloff finds wealthy gem-collector Brandon Edwards gaining possession of the largest star sapphire in the world, the 'Eye of the Daughter of the Moon', after it has been stolen in China. Edwards, at a party in his home, confides to Mr. Wong that his life is in danger. During a game of Charades, Edwards is mysteriously shot dead and the gem…",
-   "src": {
-    "archive": "The_Mystery_of_Mr._Wong"
-   },
-   "poster": "https://archive.org/services/img/The_Mystery_of_Mr._Wong",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-evilbrainfromouterspace",
    "type": "film",
    "auto": "archive",
@@ -10409,30 +10383,57 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-decay2012-thelhczombiefilmfullfilm",
+   "id": "ar-the-mystery-of-mr-wong",
    "type": "film",
    "auto": "archive",
-   "title": "Decay (2012) - The LHC Zombie Film [full film]",
-   "year": 2012,
-   "by": "H2ZZ Productions",
+   "title": "The Mystery of Mr. Wong",
+   "year": 1939,
+   "by": "Inconnu",
    "genres": [
-    "Horreur"
+    "Policier"
    ],
    "age": "12+",
    "min": 80,
-   "art": "horror",
+   "art": "noir",
    "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
    ],
    "tagline": "",
-   "desc": "Decay is a 75 minute zombie movie shot and set at the Large Hadron Collider, CERN, by physics PhD students. DecayFilm.com CC-BY-NC Trapped underground at the world's largest particle accelerator, a group of students make a deadly discovery. @DecayFilm Facebook Soundtrack now available (CC-BY): Decay OST",
+   "desc": "From IMDb : The second in the series of Mr. Wong features starring Boris Karloff finds wealthy gem-collector Brandon Edwards gaining possession of the largest star sapphire in the world, the 'Eye of the Daughter of the Moon', after it has been stolen in China. Edwards, at a party in his home, confides to Mr. Wong that his life is in danger. During a game of Charades, Edwards is mysteriously shot dead and the gem…",
    "src": {
-    "archive": "Decay2012-TheLhcZombieFilmfullFilm"
+    "archive": "The_Mystery_of_Mr._Wong"
    },
-   "poster": "https://archive.org/services/img/Decay2012-TheLhcZombieFilmfullFilm",
-   "lic": "Creative Commons (by-nc/3.0)"
+   "poster": "https://archive.org/services/img/The_Mystery_of_Mr._Wong",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-silent-santa-claus",
+   "type": "film",
+   "auto": "archive",
+   "title": "Santa Claus",
+   "year": 1925,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Film libre de droits, version intégrale.",
+   "src": {
+    "archive": "silent-santa-claus"
+   },
+   "poster": "https://archive.org/services/img/silent-santa-claus",
+   "lic": "Domaine public (œuvre de 1925)"
   },
   {
    "id": "ar-thisisnotatest",
@@ -10460,6 +10461,32 @@
    },
    "poster": "https://archive.org/services/img/ThisisNotaTest",
    "lic": "Domaine public"
+  },
+  {
+   "id": "ar-decay2012-thelhczombiefilmfullfilm",
+   "type": "film",
+   "auto": "archive",
+   "title": "Decay (2012) - The LHC Zombie Film [full film]",
+   "year": 2012,
+   "by": "H2ZZ Productions",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 80,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Decay is a 75 minute zombie movie shot and set at the Large Hadron Collider, CERN, by physics PhD students. DecayFilm.com CC-BY-NC Trapped underground at the world's largest particle accelerator, a group of students make a deadly discovery. @DecayFilm Facebook Soundtrack now available (CC-BY): Decay OST",
+   "src": {
+    "archive": "Decay2012-TheLhcZombieFilmfullFilm"
+   },
+   "poster": "https://archive.org/services/img/Decay2012-TheLhcZombieFilmfullFilm",
+   "lic": "Creative Commons (by-nc/3.0)"
   },
   {
    "id": "ar-sunset-murder-case",
@@ -10543,31 +10570,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-silent-santa-claus",
+   "id": "ar-born-to-the-saddle",
    "type": "film",
    "auto": "archive",
-   "title": "Santa Claus",
-   "year": 1925,
+   "title": "Born to the Saddle",
+   "year": 1951,
    "by": "Inconnu",
    "genres": [
-    "Muet",
     "Drame"
    ],
    "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
+   "min": 74,
+   "art": "drama",
    "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "Film libre de droits, version intégrale.",
+   "desc": "While investigating his father's death, a man become friendly with the rancher he thinks killed his father. You can find more information regarding this film on its IMDb page .",
    "src": {
-    "archive": "silent-santa-claus"
+    "archive": "born_to_the_saddle"
    },
-   "poster": "https://archive.org/services/img/silent-santa-claus",
-   "lic": "Domaine public (œuvre de 1925)"
+   "poster": "https://archive.org/services/img/born_to_the_saddle",
+   "lic": "Domaine public"
   },
   {
    "id": "ar-gammera",
@@ -10594,32 +10620,6 @@
     "archive": "gammera"
    },
    "poster": "https://archive.org/services/img/gammera",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-born-to-the-saddle",
-   "type": "film",
-   "auto": "archive",
-   "title": "Born to the Saddle",
-   "year": 1951,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 74,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "While investigating his father's death, a man become friendly with the rancher he thinks killed his father. You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "born_to_the_saddle"
-   },
-   "poster": "https://archive.org/services/img/born_to_the_saddle",
    "lic": "Domaine public"
   },
   {
@@ -10702,6 +10702,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-dont-look-in-thebasement",
+   "type": "film",
+   "auto": "archive",
+   "title": "Don't Look in the Basement",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 80,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Nurse Charlotte Beale arrives at the isolated Stephens Sanitarium to work, only to learn that Dr. Stephens was murdered by one of the patients and his successor, Dr. Geraldine Masters, is not very eager to take on new staff. Charlotte finds her job maddeningly hard as the patients torment and harass her at every turn, and she soon learns why Dr. Masters is so eager to keep outsiders out.",
+   "src": {
+    "archive": "Dont_Look_in_theBasement"
+   },
+   "poster": "https://archive.org/services/img/Dont_Look_in_theBasement",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-hididdlediddle",
    "type": "film",
    "auto": "archive",
@@ -10726,32 +10752,6 @@
     "archive": "HiDiddleDiddle"
    },
    "poster": "https://archive.org/services/img/HiDiddleDiddle",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-dont-look-in-thebasement",
-   "type": "film",
-   "auto": "archive",
-   "title": "Don't Look in the Basement",
-   "year": 1930,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Nurse Charlotte Beale arrives at the isolated Stephens Sanitarium to work, only to learn that Dr. Stephens was murdered by one of the patients and his successor, Dr. Geraldine Masters, is not very eager to take on new staff. Charlotte finds her job maddeningly hard as the patients torment and harass her at every turn, and she soon learns why Dr. Masters is so eager to keep outsiders out.",
-   "src": {
-    "archive": "Dont_Look_in_theBasement"
-   },
-   "poster": "https://archive.org/services/img/Dont_Look_in_theBasement",
    "lic": "Domaine public"
   },
   {
@@ -10810,32 +10810,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-randyridesalone",
-   "type": "film",
-   "auto": "archive",
-   "title": "Randy Rides Alone",
-   "year": 1934,
-   "by": "Paul Malvern",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 53,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "Jailed for murders he didn't commit, Randy Bowers (John Wayne) escapes only to stumble into the den of the real murderers.",
-   "src": {
-    "archive": "RandyRidesAlone"
-   },
-   "poster": "https://archive.org/services/img/RandyRidesAlone",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-getchristielove",
    "type": "film",
    "auto": "archive",
@@ -10861,6 +10835,32 @@
     "archive": "GetChristieLove"
    },
    "poster": "https://archive.org/services/img/GetChristieLove",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-randyridesalone",
+   "type": "film",
+   "auto": "archive",
+   "title": "Randy Rides Alone",
+   "year": 1934,
+   "by": "Paul Malvern",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 53,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Jailed for murders he didn't commit, Randy Bowers (John Wayne) escapes only to stumble into the den of the real murderers.",
+   "src": {
+    "archive": "RandyRidesAlone"
+   },
+   "poster": "https://archive.org/services/img/RandyRidesAlone",
    "lic": "Domaine public"
   },
   {
@@ -10996,29 +10996,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-jackie-robinson-story-the",
+   "id": "ar-doomed-to-die-1940",
    "type": "film",
    "auto": "archive",
-   "title": "Jackie Robinson Story, The",
-   "year": 1950,
-   "by": "Mort Briskin",
+   "title": "Doomed to Die",
+   "year": 1940,
+   "by": "Inconnu",
    "genres": [
-    "Drame"
+    "Policier"
    ],
-   "age": "Tous publics",
-   "min": 76,
-   "art": "drama",
+   "age": "12+",
+   "min": 80,
+   "art": "noir",
    "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
    ],
    "tagline": "",
-   "desc": "This biography of Jackie Robinson is not a great film. More than anything it represents a significant milestone in baseball and the civil right movement. Jackie doesn't do a terrible acting job which you don't really notice because the screen play, although light, is very face paced. The viewer is rocketed through the life of a young pre-teen Jackie Robinson, his football college career, touches on his military…",
+   "desc": "From IMDb : Only the possibility of avoiding a Tong War, plus persuasion by reporter Bobbie Logan leads the famous detective James Lee Wong to enter the Wentworth case. A million and a half dollars in bonds was taken from one of Cyrus P. Wentworth's ships before it was mysteriously sunk and, shortly afterward, Wentworth was found murdered. The police, led by Detective Captain Bill Street, suspect Dick Fleming…",
    "src": {
-    "archive": "Jackie_Robinson_Story_The"
+    "archive": "Doomed_to_Die_1940"
    },
-   "poster": "https://archive.org/services/img/Jackie_Robinson_Story_The",
+   "poster": "https://archive.org/services/img/Doomed_to_Die_1940",
    "lic": "Domaine public"
   },
   {
@@ -11047,32 +11047,6 @@
    },
    "poster": "https://archive.org/services/img/silent-episodes-in-the-life-of-a-gin-bottle",
    "lic": "Domaine public (œuvre de 1925)"
-  },
-  {
-   "id": "ar-doomed-to-die-1940",
-   "type": "film",
-   "auto": "archive",
-   "title": "Doomed to Die",
-   "year": 1940,
-   "by": "Inconnu",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "From IMDb : Only the possibility of avoiding a Tong War, plus persuasion by reporter Bobbie Logan leads the famous detective James Lee Wong to enter the Wentworth case. A million and a half dollars in bonds was taken from one of Cyrus P. Wentworth's ships before it was mysteriously sunk and, shortly afterward, Wentworth was found murdered. The police, led by Detective Captain Bill Street, suspect Dick Fleming…",
-   "src": {
-    "archive": "Doomed_to_Die_1940"
-   },
-   "poster": "https://archive.org/services/img/Doomed_to_Die_1940",
-   "lic": "Domaine public"
   },
   {
    "id": "ar-marihuana-the-devils-weed",
@@ -11126,6 +11100,32 @@
     "archive": "TheLimpingMan"
    },
    "poster": "https://archive.org/services/img/TheLimpingMan",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-jackie-robinson-story-the",
+   "type": "film",
+   "auto": "archive",
+   "title": "Jackie Robinson Story, The",
+   "year": 1950,
+   "by": "Mort Briskin",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 76,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "This biography of Jackie Robinson is not a great film. More than anything it represents a significant milestone in baseball and the civil right movement. Jackie doesn't do a terrible acting job which you don't really notice because the screen play, although light, is very face paced. The viewer is rocketed through the life of a young pre-teen Jackie Robinson, his football college career, touches on his military…",
+   "src": {
+    "archive": "Jackie_Robinson_Story_The"
+   },
+   "poster": "https://archive.org/services/img/Jackie_Robinson_Story_The",
    "lic": "Domaine public"
   },
   {
@@ -11238,32 +11238,6 @@
    "lic": "Domaine public (œuvre de 1925)"
   },
   {
-   "id": "ar-brand-of-the-devil",
-   "type": "film",
-   "auto": "archive",
-   "title": "Brand of the Devil",
-   "year": 1944,
-   "by": "Arthur Alexander",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "brand_of_the_devil"
-   },
-   "poster": "https://archive.org/services/img/brand_of_the_devil",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-the-red-detachment-of-women",
    "type": "film",
    "auto": "archive",
@@ -11287,6 +11261,32 @@
     "archive": "The_Red_Detachment_of_Women"
    },
    "poster": "https://archive.org/services/img/The_Red_Detachment_of_Women",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-brand-of-the-devil",
+   "type": "film",
+   "auto": "archive",
+   "title": "Brand of the Devil",
+   "year": 1944,
+   "by": "Arthur Alexander",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "brand_of_the_devil"
+   },
+   "poster": "https://archive.org/services/img/brand_of_the_devil",
    "lic": "Domaine public"
   },
   {
@@ -11395,32 +11395,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-werewolf-in-a-girls-dormitory",
-   "type": "film",
-   "auto": "archive",
-   "title": "Werewolf in a Girls' Dormitory",
-   "year": 1962,
-   "by": "Guido Giambartolomei",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "From IMDb : The new science teacher Dr. Julian Olcott (Carl Schell) with a mysterious past arrives in an institutional boarding school for troublemaker girls. Along the night, the intern Mary Smith (Mary McNeeran), who is blackmailing another teacher - Sir Alfred Whiteman (Maurice Marsac) - with some love letters, is slaughtered by a werewolf. The detective in charge of the investigation attributes the crime to a…",
-   "src": {
-    "archive": "Werewolf_In_A_Girls_Dormitory"
-   },
-   "poster": "https://archive.org/services/img/Werewolf_In_A_Girls_Dormitory",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-thearizonaraiders",
    "type": "film",
    "auto": "archive",
@@ -11474,32 +11448,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-calendar-girl",
-   "type": "film",
-   "auto": "archive",
-   "title": "Calendar Girl",
-   "year": 1948,
-   "by": "Allan Dwan",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 88,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "calendar_girl"
-   },
-   "poster": "https://archive.org/services/img/calendar_girl",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cc-1914-06-11-theknockout",
    "type": "film",
    "auto": "archive",
@@ -11523,6 +11471,32 @@
     "archive": "CC_1914_06_11_TheKnockout"
    },
    "poster": "https://archive.org/services/img/CC_1914_06_11_TheKnockout",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-calendar-girl",
+   "type": "film",
+   "auto": "archive",
+   "title": "Calendar Girl",
+   "year": 1948,
+   "by": "Allan Dwan",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 88,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "calendar_girl"
+   },
+   "poster": "https://archive.org/services/img/calendar_girl",
    "lic": "Domaine public"
   },
   {
@@ -11550,6 +11524,60 @@
    },
    "poster": "https://archive.org/services/img/young_bill_hickok",
    "lic": "Domaine public"
+  },
+  {
+   "id": "ar-youngland",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Young Land",
+   "year": 1959,
+   "by": "Patrick Ford, C.V. Whitney, Lowell J. Farrell",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 86,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "An American gunslinger (Dennis Hopper) kills a Mexican man in California immediately after the Mexican-American war. The killer is arrested and put on trial for murder with the Hispanic population waiting to learn of American justice.",
+   "src": {
+    "archive": "YoungLand"
+   },
+   "poster": "https://archive.org/services/img/YoungLand",
+   "lic": "Domaine public",
+   "isNew": 1
+  },
+  {
+   "id": "ar-itcanbedoneamigo",
+   "type": "film",
+   "auto": "archive",
+   "title": "It Can Be Done Amigo",
+   "year": 1972,
+   "by": "AtlÃ¡ntida Films",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 97,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "A drifter with fast fists and a gunfighter- pimp with fast guns help a child to claim his inheritance. - IMDB Description",
+   "src": {
+    "archive": "ItCanBeDoneAmigo"
+   },
+   "poster": "https://archive.org/services/img/ItCanBeDoneAmigo",
+   "lic": "Domaine public",
+   "isNew": 1
   },
   {
    "id": "ar-gangsters-of-the-frontier-1944",
@@ -21544,7 +21572,7 @@
  ],
  "stats": {
   "curated": 28,
-  "archive": 377,
+  "archive": 378,
   "commons": 292,
   "premieres": 61,
   "tmdb": false
