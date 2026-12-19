@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "titles": [
   {
    "id": "nosferatu",
@@ -2520,33 +2520,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-carnivalofsouls",
-   "type": "film",
-   "auto": "archive",
-   "title": "Carnival of Souls",
-   "year": 1962,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur",
-    "Thriller"
-   ],
-   "age": "12+",
-   "min": 82,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Atmospheric 60s B-horror film with a cult following. Mary Henry is enjoying the day by riding around with two friends but everything goes wrong when challenged to a drag race and their car gets forced off of a bridge. The car sinks into the murky depths, and all three women are assumed drowned. Some time later Mary emerges unscathed from the river. She tries to start a new life by becoming a church organist but Mary…",
-   "src": {
-    "archive": "CarnivalofSouls"
-   },
-   "poster": "https://archive.org/services/img/CarnivalofSouls",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cosmos-war-of-the-planets",
    "type": "film",
    "auto": "archive",
@@ -2597,6 +2570,33 @@
     "archive": "Cyrano_DeBergerac"
    },
    "poster": "https://archive.org/services/img/Cyrano_DeBergerac",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-carnivalofsouls",
+   "type": "film",
+   "auto": "archive",
+   "title": "Carnival of Souls",
+   "year": 1962,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur",
+    "Thriller"
+   ],
+   "age": "12+",
+   "min": 82,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Atmospheric 60s B-horror film with a cult following. Mary Henry is enjoying the day by riding around with two friends but everything goes wrong when challenged to a drag race and their car gets forced off of a bridge. The car sinks into the murky depths, and all three women are assumed drowned. Some time later Mary emerges unscathed from the river. She tries to start a new life by becoming a church organist but Mary…",
+   "src": {
+    "archive": "CarnivalofSouls"
+   },
+   "poster": "https://archive.org/services/img/CarnivalofSouls",
    "lic": "Domaine public"
   },
   {
@@ -2996,30 +2996,29 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-teenagers-from-outerspace",
+   "id": "ar-childbride",
    "type": "film",
    "auto": "archive",
-   "title": "Teenagers from Outer Space",
-   "year": 1959,
-   "by": "Tom Graeff",
+   "title": "Child Bride",
+   "year": 1938,
+   "by": "Kroger Babb",
    "genres": [
-    "Science-fiction",
-    "Horreur"
+    "Drame"
    ],
-   "age": "12+",
-   "min": 85,
-   "art": "scifi",
+   "age": "Tous publics",
+   "min": 62,
+   "art": "drama",
    "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "A young alien (David Love) falls for a pretty teenage Earth girl (Dawn Anderson) and they team up to try to stop the plans of his invading cohorts.",
+   "desc": "Schoolteacher in a rural community campaigns to stop the practice of older men marrying young, underage girls.",
    "src": {
-    "archive": "teenagers_from_outerspace"
+    "archive": "ChildBride"
    },
-   "poster": "https://archive.org/services/img/teenagers_from_outerspace",
+   "poster": "https://archive.org/services/img/ChildBride",
    "lic": "Domaine public"
   },
   {
@@ -3052,29 +3051,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-childbride",
+   "id": "ar-teenagers-from-outerspace",
    "type": "film",
    "auto": "archive",
-   "title": "Child Bride",
-   "year": 1938,
-   "by": "Kroger Babb",
+   "title": "Teenagers from Outer Space",
+   "year": 1959,
+   "by": "Tom Graeff",
    "genres": [
-    "Drame"
+    "Science-fiction",
+    "Horreur"
    ],
-   "age": "Tous publics",
-   "min": 62,
-   "art": "drama",
+   "age": "12+",
+   "min": 85,
+   "art": "scifi",
    "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
    ],
    "tagline": "",
-   "desc": "Schoolteacher in a rural community campaigns to stop the practice of older men marrying young, underage girls.",
+   "desc": "A young alien (David Love) falls for a pretty teenage Earth girl (Dawn Anderson) and they team up to try to stop the plans of his invading cohorts.",
    "src": {
-    "archive": "ChildBride"
+    "archive": "teenagers_from_outerspace"
    },
-   "poster": "https://archive.org/services/img/ChildBride",
+   "poster": "https://archive.org/services/img/teenagers_from_outerspace",
    "lic": "Domaine public"
   },
   {
@@ -3348,6 +3348,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-inner-sanctum-movie",
+   "type": "film",
+   "auto": "archive",
+   "title": "Inner Sanctum",
+   "year": 1948,
+   "by": "Inconnu",
+   "genres": [
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 62,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "An atmospheric film starring Charles Russell and Mary Beth Hughes. Fritz Leiber, Sr. (father of the famous author) has a cameo as a seer or psychic. \"You're very pretty ... when those lips aren't moving.\" The IMDB entry is here. This print seems to be complete and may be of higher quality than the one already in the Archive. You can load the mpeg2 file into DVDAuthorGUI (a free program) and create a DVD to watch on…",
+   "src": {
+    "archive": "Inner_Sanctum_movie"
+   },
+   "poster": "https://archive.org/services/img/Inner_Sanctum_movie",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-warofthewildcats-johnwayne1943",
    "type": "film",
    "auto": "archive",
@@ -3372,32 +3398,6 @@
     "archive": "WarOfTheWildcats-JohnWayne1943"
    },
    "poster": "https://archive.org/services/img/WarOfTheWildcats-JohnWayne1943",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-inner-sanctum-movie",
-   "type": "film",
-   "auto": "archive",
-   "title": "Inner Sanctum",
-   "year": 1948,
-   "by": "Inconnu",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 62,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "An atmospheric film starring Charles Russell and Mary Beth Hughes. Fritz Leiber, Sr. (father of the famous author) has a cameo as a seer or psychic. \"You're very pretty ... when those lips aren't moving.\" The IMDB entry is here. This print seems to be complete and may be of higher quality than the one already in the Archive. You can load the mpeg2 file into DVDAuthorGUI (a free program) and create a DVD to watch on…",
-   "src": {
-    "archive": "Inner_Sanctum_movie"
-   },
-   "poster": "https://archive.org/services/img/Inner_Sanctum_movie",
    "lic": "Domaine public"
   },
   {
@@ -3802,6 +3802,34 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-cc-1917-04-16-thecure",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"The Cure\"",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Comédie",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplin's 60th Film Released April 16 1917 The Cure is a short comedy film written and directed by Charlie Chaplin. Chaplin plays a drunk who checks into a health spa to dry out, but his suitcase full of alcohol does not aid him in this pursuit. Along the way he aggravates a large man and seduces a young lady, as Chaplin's characters are often wont to do. The film featured Chaplin's frequent co-stars Edna…",
+   "src": {
+    "archive": "CC_1917_04_16_TheCure"
+   },
+   "poster": "https://archive.org/services/img/CC_1917_04_16_TheCure",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-mommartz-weg-zum-nachbarn-1968",
    "type": "film",
    "auto": "archive",
@@ -3828,31 +3856,32 @@
    "lic": "Creative Commons (by-nc-sa/4.0)"
   },
   {
-   "id": "ar-cc-1917-04-16-thecure",
+   "id": "ar-bloodonthesun",
    "type": "film",
    "auto": "archive",
-   "title": "Charlie Chaplin's \"The Cure\"",
-   "year": 1930,
-   "by": "Inconnu",
+   "title": "Blood on the Sun",
+   "year": 1945,
+   "by": "William Cagney",
    "genres": [
-    "Muet",
-    "Comédie",
+    "Romance",
+    "Historique",
+    "Action",
     "Drame"
    ],
    "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
+   "min": 98,
+   "art": "drama",
    "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
    ],
    "tagline": "",
-   "desc": "Charlie Chaplin's 60th Film Released April 16 1917 The Cure is a short comedy film written and directed by Charlie Chaplin. Chaplin plays a drunk who checks into a health spa to dry out, but his suitcase full of alcohol does not aid him in this pursuit. Along the way he aggravates a large man and seduces a young lady, as Chaplin's characters are often wont to do. The film featured Chaplin's frequent co-stars Edna…",
+   "desc": "In pre-World War II Tokyo the American newspaper editor Nick Condon (James Cagney) working for an English-language daily paper aimed at the American business community is given a document relating to Japan's foreign affairs which could have political ramifications if found. He meets up with Iris Hilliard (Sylvia Sidney), a woman who wants to secure the document even if it means dealing with the Japanese secret…",
    "src": {
-    "archive": "CC_1917_04_16_TheCure"
+    "archive": "BloodontheSun"
    },
-   "poster": "https://archive.org/services/img/CC_1917_04_16_TheCure",
+   "poster": "https://archive.org/services/img/BloodontheSun",
    "lic": "Domaine public"
   },
   {
@@ -3882,35 +3911,6 @@
     "archive": "Kilimanjaro"
    },
    "poster": "https://archive.org/services/img/Kilimanjaro",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-bloodonthesun",
-   "type": "film",
-   "auto": "archive",
-   "title": "Blood on the Sun",
-   "year": 1945,
-   "by": "William Cagney",
-   "genres": [
-    "Romance",
-    "Historique",
-    "Action",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 98,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "In pre-World War II Tokyo the American newspaper editor Nick Condon (James Cagney) working for an English-language daily paper aimed at the American business community is given a document relating to Japan's foreign affairs which could have political ramifications if found. He meets up with Iris Hilliard (Sylvia Sidney), a woman who wants to secure the document even if it means dealing with the Japanese secret…",
-   "src": {
-    "archive": "BloodontheSun"
-   },
-   "poster": "https://archive.org/services/img/BloodontheSun",
    "lic": "Domaine public"
   },
   {
@@ -4020,32 +4020,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cc-1914-08-31-thegoodfornothing",
-   "type": "film",
-   "auto": "archive",
-   "title": "Charlie Chaplin's \"The Good For Nothing\"",
-   "year": 1914,
-   "by": "Inconnu",
-   "genres": [
-    "Muet"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Charlie Chaplins 25th Film Released Aug. 31 1914 As His New Profession An American comedy silent film made at the Keystone Studios and starring Charlie Chaplin. The film involves Chaplin taking care of a man in a wheelchair. Charlie Chaplin In The Internet Archive __________________________________________________",
-   "src": {
-    "archive": "CC_1914_08_31_TheGoodforNothing"
-   },
-   "poster": "https://archive.org/services/img/CC_1914_08_31_TheGoodforNothing",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-disorder-in-the-court",
    "type": "film",
    "auto": "archive",
@@ -4097,6 +4071,32 @@
     "archive": "Intolerance"
    },
    "poster": "https://archive.org/services/img/Intolerance",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-cc-1914-08-31-thegoodfornothing",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"The Good For Nothing\"",
+   "year": 1914,
+   "by": "Inconnu",
+   "genres": [
+    "Muet"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplins 25th Film Released Aug. 31 1914 As His New Profession An American comedy silent film made at the Keystone Studios and starring Charlie Chaplin. The film involves Chaplin taking care of a man in a wheelchair. Charlie Chaplin In The Internet Archive __________________________________________________",
+   "src": {
+    "archive": "CC_1914_08_31_TheGoodforNothing"
+   },
+   "poster": "https://archive.org/services/img/CC_1914_08_31_TheGoodforNothing",
    "lic": "Domaine public"
   },
   {
@@ -4234,32 +4234,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-hitch-hiker",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Hitch-Hiker",
-   "year": 1953,
-   "by": "Inconnu",
-   "genres": [
-    "Thriller"
-   ],
-   "age": "Tous publics",
-   "min": 70,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "Edmond O'Brien and Frank Lovejoy pick up a hitch-hiker (William Talman) who turns out to be an insane escaped convict. The mpeg2 file is ready to be loaded into dvdAuthorGUI to create a DVD to watch on your television.",
-   "src": {
-    "archive": "Hitch_Hiker"
-   },
-   "poster": "https://archive.org/services/img/Hitch_Hiker",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-atwarwiththearmy",
    "type": "film",
    "auto": "archive",
@@ -4285,6 +4259,32 @@
     "archive": "AtWarWithTheArmy"
    },
    "poster": "https://archive.org/services/img/AtWarWithTheArmy",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-hitch-hiker",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Hitch-Hiker",
+   "year": 1953,
+   "by": "Inconnu",
+   "genres": [
+    "Thriller"
+   ],
+   "age": "Tous publics",
+   "min": 70,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "Edmond O'Brien and Frank Lovejoy pick up a hitch-hiker (William Talman) who turns out to be an insane escaped convict. The mpeg2 file is ready to be loaded into dvdAuthorGUI to create a DVD to watch on your television.",
+   "src": {
+    "archive": "Hitch_Hiker"
+   },
+   "poster": "https://archive.org/services/img/Hitch_Hiker",
    "lic": "Domaine public"
   },
   {
@@ -4342,31 +4342,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-theover-the-hillgangridesagain",
+   "id": "ar-cc-1914-02-07-kidsautoraceatvenice",
    "type": "film",
    "auto": "archive",
-   "title": "The Over-the-Hill Gang Rides Again",
-   "year": 1970,
-   "by": "Shelley Hull",
+   "title": "Charlie Chaplin's \"Kids Auto Race At Venice\"",
+   "year": 1914,
+   "by": "Inconnu",
    "genres": [
-    "Comédie",
-    "Western",
+    "Muet",
     "Famille"
    ],
    "age": "Tous publics",
-   "min": 73,
-   "art": "family",
+   "min": 80,
+   "art": "expr",
    "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
    ],
    "tagline": "",
-   "desc": "The old-time comrades-in-arms join forces to sober up an old buddy, a down-and-out drunk, and restore his reputation. It´s the only movie where you can see Fred Astaire with a mustache!",
+   "desc": "Charlie Chaplin's 2nd Film Released Feb. 07 1914 Kid Auto Races At Venice is 1914 American-made motion picture starring Charlie Chaplin in which his \"Tramp\" character makes a first appearance. Made by Keystone Studios and directed by Henry Lehrman, in it Chaplin plays a spectator at a 'baby-cart race' in California. The spectator keeps getting in the way of the camera and interferes with the race, causing great…",
    "src": {
-    "archive": "TheOver-the-HillGangRidesAgain"
+    "archive": "CC_1914_02_07_KidsAutoRaceAtVenice"
    },
-   "poster": "https://archive.org/services/img/TheOver-the-HillGangRidesAgain",
+   "poster": "https://archive.org/services/img/CC_1914_02_07_KidsAutoRaceAtVenice",
    "lic": "Domaine public"
   },
   {
@@ -4397,30 +4396,31 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-cc-1914-02-07-kidsautoraceatvenice",
+   "id": "ar-theover-the-hillgangridesagain",
    "type": "film",
    "auto": "archive",
-   "title": "Charlie Chaplin's \"Kids Auto Race At Venice\"",
-   "year": 1914,
-   "by": "Inconnu",
+   "title": "The Over-the-Hill Gang Rides Again",
+   "year": 1970,
+   "by": "Shelley Hull",
    "genres": [
-    "Muet",
+    "Comédie",
+    "Western",
     "Famille"
    ],
    "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
+   "min": 73,
+   "art": "family",
    "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
    ],
    "tagline": "",
-   "desc": "Charlie Chaplin's 2nd Film Released Feb. 07 1914 Kid Auto Races At Venice is 1914 American-made motion picture starring Charlie Chaplin in which his \"Tramp\" character makes a first appearance. Made by Keystone Studios and directed by Henry Lehrman, in it Chaplin plays a spectator at a 'baby-cart race' in California. The spectator keeps getting in the way of the camera and interferes with the race, causing great…",
+   "desc": "The old-time comrades-in-arms join forces to sober up an old buddy, a down-and-out drunk, and restore his reputation. It´s the only movie where you can see Fred Astaire with a mustache!",
    "src": {
-    "archive": "CC_1914_02_07_KidsAutoRaceAtVenice"
+    "archive": "TheOver-the-HillGangRidesAgain"
    },
-   "poster": "https://archive.org/services/img/CC_1914_02_07_KidsAutoRaceAtVenice",
+   "poster": "https://archive.org/services/img/TheOver-the-HillGangRidesAgain",
    "lic": "Domaine public"
   },
   {
@@ -4636,6 +4636,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-behindgreenlights-high-q-mp4",
+   "type": "film",
+   "auto": "archive",
+   "title": "Behind Green Lights",
+   "year": 1946,
+   "by": "Inconnu",
+   "genres": [
+    "Policier",
+    "Drame"
+   ],
+   "age": "12+",
+   "min": 80,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "The action begins when a car occupied by the corpse of a sleazy private detective glides down a hill and winds up in front of a police station. (The title of the film stems from the fact that police stations used to have green lights at the entrance.) Currently (2010-02-23) the movie is rated 7.2 at the IMDB ! Some of the stars are William Gargan, Carole Landis, John Ireland, Charles Russell, and Don Beddoe.…",
+   "src": {
+    "archive": "BehindGreenLights_high_Q_mp4"
+   },
+   "poster": "https://archive.org/services/img/BehindGreenLights_high_Q_mp4",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-waroftherobots",
    "type": "film",
    "auto": "archive",
@@ -4741,33 +4768,6 @@
     "archive": "cco_attackofthegiantleeches"
    },
    "poster": "https://archive.org/services/img/cco_attackofthegiantleeches",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-behindgreenlights-high-q-mp4",
-   "type": "film",
-   "auto": "archive",
-   "title": "Behind Green Lights",
-   "year": 1946,
-   "by": "Inconnu",
-   "genres": [
-    "Policier",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "The action begins when a car occupied by the corpse of a sleazy private detective glides down a hill and winds up in front of a police station. (The title of the film stems from the fact that police stations used to have green lights at the entrance.) Currently (2010-02-23) the movie is rated 7.2 at the IMDB ! Some of the stars are William Gargan, Carole Landis, John Ireland, Charles Russell, and Don Beddoe.…",
-   "src": {
-    "archive": "BehindGreenLights_high_Q_mp4"
-   },
-   "poster": "https://archive.org/services/img/BehindGreenLights_high_Q_mp4",
    "lic": "Domaine public"
   },
   {
@@ -4955,33 +4955,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-the-general-buster-keaton",
-   "type": "film",
-   "auto": "archive",
-   "title": "The General (complete & clearer)",
-   "year": 1926,
-   "by": "Inconnu",
-   "genres": [
-    "Muet",
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 78,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "A great Buster Keaton silent movie. In 1862, after spies steal his locomotive, \"The General\", he wages a one-man battle to recover it. The copies previously uploaded here were either incomplete or too blurry. I hope that this copy will be more satisfactory.",
-   "src": {
-    "archive": "The_General_Buster_Keaton"
-   },
-   "poster": "https://archive.org/services/img/The_General_Buster_Keaton",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-theluckytexan",
    "type": "film",
    "auto": "archive",
@@ -5063,32 +5036,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-thephantomcreeps",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Phantom Creeps",
-   "year": 1939,
-   "by": "Henry MacRae",
-   "genres": [
-    "Science-fiction"
-   ],
-   "age": "Tous publics",
-   "min": 78,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "The Phantom Creeps is everything an old classic B sci-fi is supposed to be. It features Bela Lugosi (as Dr. Zorka), a mad megalomaniac genius with a utility belt and a sack of gadgets that would make Batman and James Bond blush, against a team of CIA-types, a reporter, and local law enforcement. Lugosi hams up a storm and really seems to enjoy himself in this immensely silly role. His somewhat untrustworthy and dull…",
-   "src": {
-    "archive": "ThePhantomCreeps"
-   },
-   "poster": "https://archive.org/services/img/ThePhantomCreeps",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-endoftheworld",
    "type": "film",
    "auto": "archive",
@@ -5114,6 +5061,59 @@
     "archive": "EndoftheWorld"
    },
    "poster": "https://archive.org/services/img/EndoftheWorld",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-the-general-buster-keaton",
+   "type": "film",
+   "auto": "archive",
+   "title": "The General (complete & clearer)",
+   "year": 1926,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 78,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "A great Buster Keaton silent movie. In 1862, after spies steal his locomotive, \"The General\", he wages a one-man battle to recover it. The copies previously uploaded here were either incomplete or too blurry. I hope that this copy will be more satisfactory.",
+   "src": {
+    "archive": "The_General_Buster_Keaton"
+   },
+   "poster": "https://archive.org/services/img/The_General_Buster_Keaton",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-thephantomcreeps",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Phantom Creeps",
+   "year": 1939,
+   "by": "Henry MacRae",
+   "genres": [
+    "Science-fiction"
+   ],
+   "age": "Tous publics",
+   "min": 78,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "The Phantom Creeps is everything an old classic B sci-fi is supposed to be. It features Bela Lugosi (as Dr. Zorka), a mad megalomaniac genius with a utility belt and a sack of gadgets that would make Batman and James Bond blush, against a team of CIA-types, a reporter, and local law enforcement. Lugosi hams up a storm and really seems to enjoy himself in this immensely silly role. His somewhat untrustworthy and dull…",
+   "src": {
+    "archive": "ThePhantomCreeps"
+   },
+   "poster": "https://archive.org/services/img/ThePhantomCreeps",
    "lic": "Domaine public"
   },
   {
@@ -5196,33 +5196,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-mymangodfrey1936",
-   "type": "film",
-   "auto": "archive",
-   "title": "My Man Godfrey",
-   "year": 1936,
-   "by": "Inconnu",
-   "genres": [
-    "Comédie",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 94,
-   "art": "family",
-   "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "A ditzy socialite finds a homeless man for a scavenger hunt and then hires him as their butler.",
-   "src": {
-    "archive": "MyManGodfrey1936"
-   },
-   "poster": "https://archive.org/services/img/MyManGodfrey1936",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-chelovekskinoapparatommanwithamoviecamer",
    "type": "film",
    "auto": "archive",
@@ -5248,6 +5221,33 @@
     "archive": "ChelovekskinoapparatomManWithAMovieCamera"
    },
    "poster": "https://archive.org/services/img/ChelovekskinoapparatomManWithAMovieCamera",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-mymangodfrey1936",
+   "type": "film",
+   "auto": "archive",
+   "title": "My Man Godfrey",
+   "year": 1936,
+   "by": "Inconnu",
+   "genres": [
+    "Comédie",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 94,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "A ditzy socialite finds a homeless man for a scavenger hunt and then hires him as their butler.",
+   "src": {
+    "archive": "MyManGodfrey1936"
+   },
+   "poster": "https://archive.org/services/img/MyManGodfrey1936",
    "lic": "Domaine public"
   },
   {
@@ -5652,6 +5652,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-fightingcaravans1931-368",
+   "type": "film",
+   "auto": "archive",
+   "title": "Fighting Caravans",
+   "year": 1931,
+   "by": "Inconnu",
+   "genres": [
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "A pioneer wagon train heads west from Missouri. When they are attacked by Indians Gary Cooper fights off the attack. Mystic Nights Videos",
+   "src": {
+    "archive": "FightingCaravans1931_368"
+   },
+   "poster": "https://archive.org/services/img/FightingCaravans1931_368",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-theghosttrain",
    "type": "film",
    "auto": "archive",
@@ -5676,32 +5702,6 @@
     "archive": "TheGhostTrain"
    },
    "poster": "https://archive.org/services/img/TheGhostTrain",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-fightingcaravans1931-368",
-   "type": "film",
-   "auto": "archive",
-   "title": "Fighting Caravans",
-   "year": 1931,
-   "by": "Inconnu",
-   "genres": [
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "epic",
-   "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
-   ],
-   "tagline": "",
-   "desc": "A pioneer wagon train heads west from Missouri. When they are attacked by Indians Gary Cooper fights off the attack. Mystic Nights Videos",
-   "src": {
-    "archive": "FightingCaravans1931_368"
-   },
-   "poster": "https://archive.org/services/img/FightingCaravans1931_368",
    "lic": "Domaine public"
   },
   {
@@ -5891,6 +5891,32 @@
    "lic": "Domaine public (œuvre de 1923)"
   },
   {
+   "id": "ar-fed-up-genetic-engineering",
+   "type": "film",
+   "auto": "archive",
+   "title": "Fed Up! Genetic Engineering, Industrial Agriculture, and Sustainable Alternatives",
+   "year": 1930,
+   "by": "Angelo Sacerdote",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "About 70% of the food we eat contains genetically modified ingredients and is not labeled. The biotechnology industry is spending $50 million a year to convince us that this technology is our only hope for feeding the world and saving the environment. Family farmers are disappearing at an astonishing rate as people continue to go hungry both here and abroad. Using hilarious and disturbing archival footage and…",
+   "src": {
+    "archive": "Fed_Up_Genetic_Engineering"
+   },
+   "poster": "https://archive.org/services/img/Fed_Up_Genetic_Engineering",
+   "lic": "Creative Commons (by-nc-nd/3.0/us)"
+  },
+  {
    "id": "ar-hell-town",
    "type": "film",
    "auto": "archive",
@@ -5916,32 +5942,6 @@
    },
    "poster": "https://archive.org/services/img/Hell_Town",
    "lic": "Domaine public"
-  },
-  {
-   "id": "ar-fed-up-genetic-engineering",
-   "type": "film",
-   "auto": "archive",
-   "title": "Fed Up! Genetic Engineering, Industrial Agriculture, and Sustainable Alternatives",
-   "year": 1930,
-   "by": "Angelo Sacerdote",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "About 70% of the food we eat contains genetically modified ingredients and is not labeled. The biotechnology industry is spending $50 million a year to convince us that this technology is our only hope for feeding the world and saving the environment. Family farmers are disappearing at an astonishing rate as people continue to go hungry both here and abroad. Using hilarious and disturbing archival footage and…",
-   "src": {
-    "archive": "Fed_Up_Genetic_Engineering"
-   },
-   "poster": "https://archive.org/services/img/Fed_Up_Genetic_Engineering",
-   "lic": "Creative Commons (by-nc-nd/3.0/us)"
   },
   {
    "id": "ar-cc-1914-12-05-afairexchange",
@@ -6402,6 +6402,33 @@
    "lic": "Creative Commons (by/3.0)"
   },
   {
+   "id": "ar-rogues-tavern",
+   "type": "film",
+   "auto": "archive",
+   "title": "Rogue's Tavern",
+   "year": 1936,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur",
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 80,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "rogues_tavern"
+   },
+   "poster": "https://archive.org/services/img/rogues_tavern",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-beneath-the-12-mile-reef",
    "type": "film",
    "auto": "archive",
@@ -6478,6 +6505,32 @@
     "archive": "MushAndMilk"
    },
    "poster": "https://archive.org/services/img/MushAndMilk",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-drillerkilleruncut1979",
+   "type": "film",
+   "auto": "archive",
+   "title": "Driller Killer-Uncut",
+   "year": 1979,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 80,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "An artist slowly loses his mind as he and his two female friends scrape to pay the bills. The punk band downstairs increasingly agitates him, his art dealer is demanding that he complete his big canvas painting as promised, and he gets into fights with his girlfriends. When the dealer laughs at his canvas he snaps, and begins taking it out on the people responsible for his pain and random transients in the manner…",
+   "src": {
+    "archive": "DrillerKillerUncut1979"
+   },
+   "poster": "https://archive.org/services/img/DrillerKillerUncut1979",
    "lic": "Domaine public"
   },
   {
@@ -6560,33 +6613,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-rogues-tavern",
-   "type": "film",
-   "auto": "archive",
-   "title": "Rogue's Tavern",
-   "year": 1936,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur",
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "rogues_tavern"
-   },
-   "poster": "https://archive.org/services/img/rogues_tavern",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-king-of-the-zombies",
    "type": "film",
    "auto": "archive",
@@ -6665,32 +6691,6 @@
     "archive": "TheWildWomenOfWongoVideoQualityUpgrade"
    },
    "poster": "https://archive.org/services/img/TheWildWomenOfWongoVideoQualityUpgrade",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-drillerkilleruncut1979",
-   "type": "film",
-   "auto": "archive",
-   "title": "Driller Killer-Uncut",
-   "year": 1979,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 80,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "An artist slowly loses his mind as he and his two female friends scrape to pay the bills. The punk band downstairs increasingly agitates him, his art dealer is demanding that he complete his big canvas painting as promised, and he gets into fights with his girlfriends. When the dealer laughs at his canvas he snaps, and begins taking it out on the people responsible for his pain and random transients in the manner…",
-   "src": {
-    "archive": "DrillerKillerUncut1979"
-   },
-   "poster": "https://archive.org/services/img/DrillerKillerUncut1979",
    "lic": "Domaine public"
   },
   {
@@ -6853,6 +6853,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-doublefeaturehell8grindhouse3",
+   "type": "film",
+   "auto": "archive",
+   "title": "DOUBLE FEATURE HELL 8 (Grindhouse 3)",
+   "year": 1930,
+   "by": "The 2am Theater",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 165,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "ADULT CONTENT -- NUDITY The 2am Theater staff was out on parole just long enough to cobble together this third and final grindhouse double feature simulation: Your cinematic dumpster diving begins with previews of coming infractions, followed by the short, \"These Girls Are fools.\" The first feature presentation, in blushing color, is the topless sci fi anti-classic, \"Nude on the Moon.\" Next an intermission short…",
+   "src": {
+    "archive": "DoubleFeatureHell8grindhouse3"
+   },
+   "poster": "https://archive.org/services/img/DoubleFeatureHell8grindhouse3",
+   "lic": "Domaine public",
+   "isNew": 1
+  },
+  {
    "id": "ar-till-the-clouds-roll-by",
    "type": "film",
    "auto": "archive",
@@ -6902,35 +6929,6 @@
     "archive": "miss_london_ltd_1943"
    },
    "poster": "https://archive.org/services/img/miss_london_ltd_1943",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-howawfulaboutallan",
-   "type": "film",
-   "auto": "archive",
-   "title": "How Awful About Allan",
-   "year": 1970,
-   "by": "George Edwards, Aaron Spelling",
-   "genres": [
-    "Horreur",
-    "Policier",
-    "Thriller",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 73,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Allan (Anthony Perkins) is blamed for an accidental fire that killed his father (Kent Smith), disfigured his sister (Julie Harris) and landed him in an institution. Eight months later, partially blind and guilt-stricken, he's let out of an institution and rents a room from his estranged sibling in an effort to put his life back together, but someone is out for revenge and wants to drive him crazy.",
-   "src": {
-    "archive": "HowAwfulAboutAllan"
-   },
-   "poster": "https://archive.org/services/img/HowAwfulAboutAllan",
    "lic": "Domaine public"
   },
   {
@@ -6986,33 +6984,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-transatlantic-tunnel",
-   "type": "film",
-   "auto": "archive",
-   "title": "Transatlantic Tunnel",
-   "year": 1935,
-   "by": "Michael Balcon",
-   "genres": [
-    "Science-fiction",
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 82,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "Taken from IMDB : Engineers Richard McAllan and Frederick Robinson manage to get financial backing for a gigantic project to build a tunnel from England to America. His biggest supporter is Varlia Lloyd, daughter of one of the backers, and she uses her influence more than once to keep the project going. Mack's wife Ruth is also supportive, although his constantly being away on the tunnel project strains their…",
-   "src": {
-    "archive": "transatlantic_tunnel"
-   },
-   "poster": "https://archive.org/services/img/transatlantic_tunnel",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-made-for-each-other-film",
    "type": "film",
    "auto": "archive",
@@ -7038,6 +7009,62 @@
     "archive": "made_for_each_other_film"
    },
    "poster": "https://archive.org/services/img/made_for_each_other_film",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-howawfulaboutallan",
+   "type": "film",
+   "auto": "archive",
+   "title": "How Awful About Allan",
+   "year": 1970,
+   "by": "George Edwards, Aaron Spelling",
+   "genres": [
+    "Horreur",
+    "Policier",
+    "Thriller",
+    "Drame"
+   ],
+   "age": "12+",
+   "min": 73,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Allan (Anthony Perkins) is blamed for an accidental fire that killed his father (Kent Smith), disfigured his sister (Julie Harris) and landed him in an institution. Eight months later, partially blind and guilt-stricken, he's let out of an institution and rents a room from his estranged sibling in an effort to put his life back together, but someone is out for revenge and wants to drive him crazy.",
+   "src": {
+    "archive": "HowAwfulAboutAllan"
+   },
+   "poster": "https://archive.org/services/img/HowAwfulAboutAllan",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-transatlantic-tunnel",
+   "type": "film",
+   "auto": "archive",
+   "title": "Transatlantic Tunnel",
+   "year": 1935,
+   "by": "Michael Balcon",
+   "genres": [
+    "Science-fiction",
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 82,
+   "art": "scifi",
+   "pal": [
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
+   ],
+   "tagline": "",
+   "desc": "Taken from IMDB : Engineers Richard McAllan and Frederick Robinson manage to get financial backing for a gigantic project to build a tunnel from England to America. His biggest supporter is Varlia Lloyd, daughter of one of the backers, and she uses her influence more than once to keep the project going. Mack's wife Ruth is also supportive, although his constantly being away on the tunnel project strains their…",
+   "src": {
+    "archive": "transatlantic_tunnel"
+   },
+   "poster": "https://archive.org/services/img/transatlantic_tunnel",
    "lic": "Domaine public"
   },
   {
@@ -7095,6 +7122,32 @@
    "lic": "Domaine public (œuvre de 1906)"
   },
   {
+   "id": "ar-bluebeard",
+   "type": "film",
+   "auto": "archive",
+   "title": "Bluebeard",
+   "year": 1944,
+   "by": "Leon Fromkess",
+   "genres": [
+    "Horreur"
+   ],
+   "age": "12+",
+   "min": 70,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Young female models are being strangled inexplicably. Will law enforcement be able to stop the crime wave before more women become victims? You can find more information regarding this film on its IMDb page . John Carradine .... Gaston Morrell Jean Parker .... Lucille Nils Asther .... Inspector Lefevre Ludwig Stössel .... Jean Lamarte (as Ludwig Stossel) George Pembroke .... Inspector Renard Teala Loring ....…",
+   "src": {
+    "archive": "Bluebeard"
+   },
+   "poster": "https://archive.org/services/img/Bluebeard",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-lady-x",
    "type": "film",
    "auto": "archive",
@@ -7119,32 +7172,6 @@
     "archive": "Lady_X"
    },
    "poster": "https://archive.org/services/img/Lady_X",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-bluebeard",
-   "type": "film",
-   "auto": "archive",
-   "title": "Bluebeard",
-   "year": 1944,
-   "by": "Leon Fromkess",
-   "genres": [
-    "Horreur"
-   ],
-   "age": "12+",
-   "min": 70,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Young female models are being strangled inexplicably. Will law enforcement be able to stop the crime wave before more women become victims? You can find more information regarding this film on its IMDb page . John Carradine .... Gaston Morrell Jean Parker .... Lucille Nils Asther .... Inspector Lefevre Ludwig Stössel .... Jean Lamarte (as Ludwig Stossel) George Pembroke .... Inspector Renard Teala Loring ....…",
-   "src": {
-    "archive": "Bluebeard"
-   },
-   "poster": "https://archive.org/services/img/Bluebeard",
    "lic": "Domaine public"
   },
   {
@@ -7359,6 +7386,34 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-billythekidreturns",
+   "type": "film",
+   "auto": "archive",
+   "title": "Billy the Kid Returns",
+   "year": 1938,
+   "by": "Charles E. Ford",
+   "genres": [
+    "Comédie",
+    "Western",
+    "Action"
+   ],
+   "age": "Tous publics",
+   "min": 53,
+   "art": "family",
+   "pal": [
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
+   ],
+   "tagline": "",
+   "desc": "After Pat Garrett kills Billy the Kid, Billy's look-alike Roy Rogers arrives and is mistaken for him.",
+   "src": {
+    "archive": "BillytheKidReturns"
+   },
+   "poster": "https://archive.org/services/img/BillytheKidReturns",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-dick-tracy-detctive",
    "type": "film",
    "auto": "archive",
@@ -7466,31 +7521,31 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-billythekidreturns",
+   "id": "ar-phantom-ship",
    "type": "film",
    "auto": "archive",
-   "title": "Billy the Kid Returns",
-   "year": 1938,
-   "by": "Charles E. Ford",
+   "title": "Phantom Ship , The",
+   "year": 1936,
+   "by": "Henry Passmore",
    "genres": [
-    "Comédie",
-    "Western",
-    "Action"
+    "Horreur",
+    "Policier",
+    "Drame"
    ],
-   "age": "Tous publics",
-   "min": 53,
-   "art": "family",
+   "age": "12+",
+   "min": 61,
+   "art": "horror",
    "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "After Pat Garrett kills Billy the Kid, Billy's look-alike Roy Rogers arrives and is mistaken for him.",
+   "desc": "Also known as \"The Mystery of the Marie Celeste\". You can find more information regarding this film on its IMDb page .",
    "src": {
-    "archive": "BillytheKidReturns"
+    "archive": "phantom_ship"
    },
-   "poster": "https://archive.org/services/img/BillytheKidReturns",
+   "poster": "https://archive.org/services/img/phantom_ship",
    "lic": "Domaine public"
   },
   {
@@ -7520,60 +7575,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-thechase",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Chase",
-   "year": 1946,
-   "by": "Seymour Nebenzal, Eugene Frenke",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 86,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "Returning a lost wallet gains unemployed veteran Chuck Scott (Robert Cummings) a job as chauffeur to Eddie Roman (Steve Cochran), a seeming gangster whose enemies have a way of meeting violent ends. The job proves nerve-wracking, and soon Chuck finds himself pledged to help Eddie's lovely, fearful, prisoner-wife Lorna (Michèle Morgan) to escape. The result leaves Chuck caught like a rat in a trap, vainly seeking a…",
-   "src": {
-    "archive": "TheChase_"
-   },
-   "poster": "https://archive.org/services/img/TheChase_",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-phantom-ship",
-   "type": "film",
-   "auto": "archive",
-   "title": "Phantom Ship , The",
-   "year": 1936,
-   "by": "Henry Passmore",
-   "genres": [
-    "Horreur",
-    "Policier",
-    "Drame"
-   ],
-   "age": "12+",
-   "min": 61,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Also known as \"The Mystery of the Marie Celeste\". You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "phantom_ship"
-   },
-   "poster": "https://archive.org/services/img/phantom_ship",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-drjekyllandmrhyde",
    "type": "film",
    "auto": "archive",
@@ -7599,6 +7600,32 @@
    },
    "poster": "https://archive.org/services/img/DrJekyllandMrHyde",
    "lic": "Domaine public (œuvre de 1920)"
+  },
+  {
+   "id": "ar-thechase",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Chase",
+   "year": 1946,
+   "by": "Seymour Nebenzal, Eugene Frenke",
+   "genres": [
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 86,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "Returning a lost wallet gains unemployed veteran Chuck Scott (Robert Cummings) a job as chauffeur to Eddie Roman (Steve Cochran), a seeming gangster whose enemies have a way of meeting violent ends. The job proves nerve-wracking, and soon Chuck finds himself pledged to help Eddie's lovely, fearful, prisoner-wife Lorna (Michèle Morgan) to escape. The result leaves Chuck caught like a rat in a trap, vainly seeking a…",
+   "src": {
+    "archive": "TheChase_"
+   },
+   "poster": "https://archive.org/services/img/TheChase_",
+   "lic": "Domaine public"
   },
   {
    "id": "ar-rocky-mountain-mystery-1935",
@@ -7788,30 +7815,31 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-kansascityconfidencial",
+   "id": "ar-creaturefromthehauntedsea",
    "type": "film",
    "auto": "archive",
-   "title": "Kansas City Confidential",
-   "year": 1952,
-   "by": "Edward Small",
+   "title": "Creature from the Haunted Sea",
+   "year": 1961,
+   "by": "Inconnu",
    "genres": [
-    "Policier",
-    "Drame"
+    "Horreur",
+    "Comédie",
+    "Policier"
    ],
    "age": "12+",
-   "min": 99,
-   "art": "noir",
+   "min": 74,
+   "art": "horror",
    "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
    ],
    "tagline": "",
-   "desc": "Four robbers hold up an armored truck getting away with over a million dollars in cash. Joe Rolfe (John Payne), a down-on-his-luck flower delivery truck driver is accused of being involved and is beaten up by the local police. Released due to lack of evidence, Joe, following the clues to a Mexican resort, decides to look for the men who set him up and get revenge.",
+   "desc": "When a Carribean Island is engulfed by a revolution, one unscrupulous American mobster, Renzo Capeto plans to clean up with a get-rich-quick scheme. His diabolical plan is to provide refuge for the loyalists, and the contents of the government coffers, on his boat. He would then murder his passenger and escape with a fortune. Planning to blame their deaths on a mythical sea monster, no one is more surprised than…",
    "src": {
-    "archive": "kansascityconfidencial"
+    "archive": "CreatureFromTheHauntedSea"
    },
-   "poster": "https://archive.org/services/img/kansascityconfidencial",
+   "poster": "https://archive.org/services/img/CreatureFromTheHauntedSea",
    "lic": "Domaine public"
   },
   {
@@ -7843,6 +7871,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-kansascityconfidencial",
+   "type": "film",
+   "auto": "archive",
+   "title": "Kansas City Confidential",
+   "year": 1952,
+   "by": "Edward Small",
+   "genres": [
+    "Policier",
+    "Drame"
+   ],
+   "age": "12+",
+   "min": 99,
+   "art": "noir",
+   "pal": [
+    "#2a2a33",
+    "#050508",
+    "#e8e8f0"
+   ],
+   "tagline": "",
+   "desc": "Four robbers hold up an armored truck getting away with over a million dollars in cash. Joe Rolfe (John Payne), a down-on-his-luck flower delivery truck driver is accused of being involved and is beaten up by the local police. Released due to lack of evidence, Joe, following the clues to a Mexican resort, decides to look for the men who set him up and get revenge.",
+   "src": {
+    "archive": "kansascityconfidencial"
+   },
+   "poster": "https://archive.org/services/img/kansascityconfidencial",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-breaking-with-old-ideas",
    "type": "film",
    "auto": "archive",
@@ -7867,33 +7922,6 @@
    },
    "poster": "https://archive.org/services/img/Breaking_With_Old_Ideas",
    "lic": "Creative Commons (by-nc-sa/3.0)"
-  },
-  {
-   "id": "ar-private-buckaroo-ipod",
-   "type": "film",
-   "auto": "archive",
-   "title": "Private Buckaroo",
-   "year": 1942,
-   "by": "Inconnu",
-   "genres": [
-    "Comédie",
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 67,
-   "art": "family",
-   "pal": [
-    "#ff7a5c",
-    "#2a0f3d",
-    "#fff35c"
-   ],
-   "tagline": "",
-   "desc": "WWII era Musical starring Dick Foran, the Andrew Sisters, Harry James, and Joe E Lewis. Dick Foran play a western style crooner who's anxious to join the Army. After he's enlisted he thinks he's to good for basic training which raises the ire of his fellow soldiers.",
-   "src": {
-    "archive": "private_buckaroo_ipod"
-   },
-   "poster": "https://archive.org/services/img/private_buckaroo_ipod",
-   "lic": "Domaine public"
   },
   {
    "id": "ar-anightintheshow",
@@ -7923,31 +7951,30 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-creaturefromthehauntedsea",
+   "id": "ar-private-buckaroo-ipod",
    "type": "film",
    "auto": "archive",
-   "title": "Creature from the Haunted Sea",
-   "year": 1961,
+   "title": "Private Buckaroo",
+   "year": 1942,
    "by": "Inconnu",
    "genres": [
-    "Horreur",
     "Comédie",
-    "Policier"
+    "Historique"
    ],
-   "age": "12+",
-   "min": 74,
-   "art": "horror",
+   "age": "Tous publics",
+   "min": 67,
+   "art": "family",
    "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
+    "#ff7a5c",
+    "#2a0f3d",
+    "#fff35c"
    ],
    "tagline": "",
-   "desc": "When a Carribean Island is engulfed by a revolution, one unscrupulous American mobster, Renzo Capeto plans to clean up with a get-rich-quick scheme. His diabolical plan is to provide refuge for the loyalists, and the contents of the government coffers, on his boat. He would then murder his passenger and escape with a fortune. Planning to blame their deaths on a mythical sea monster, no one is more surprised than…",
+   "desc": "WWII era Musical starring Dick Foran, the Andrew Sisters, Harry James, and Joe E Lewis. Dick Foran play a western style crooner who's anxious to join the Army. After he's enlisted he thinks he's to good for basic training which raises the ire of his fellow soldiers.",
    "src": {
-    "archive": "CreatureFromTheHauntedSea"
+    "archive": "private_buckaroo_ipod"
    },
-   "poster": "https://archive.org/services/img/CreatureFromTheHauntedSea",
+   "poster": "https://archive.org/services/img/private_buckaroo_ipod",
    "lic": "Domaine public"
   },
   {
@@ -8162,6 +8189,32 @@
     "archive": "The_Sadist"
    },
    "poster": "https://archive.org/services/img/The_Sadist",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-abucketofblood1959",
+   "type": "film",
+   "auto": "archive",
+   "title": "A Bucket of Blood",
+   "year": 1959,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 64,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "A Bucket of Bllod is a 1959 B movie, produced and directed by Roger Corman and starring Dick Miller, who plays Walter Paisley, a waiter in a hip cafe frequented by artists and poets. Walter dreams of being an artist as well and all it takes to set him on the right path is a dead cat. You can find out more about A Bucket of Blood at A Passion For Horror .",
+   "src": {
+    "archive": "ABucketOfBlood1959"
+   },
+   "poster": "https://archive.org/services/img/ABucketOfBlood1959",
    "lic": "Domaine public"
   },
   {
@@ -8405,32 +8458,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-abucketofblood1959",
-   "type": "film",
-   "auto": "archive",
-   "title": "A Bucket of Blood",
-   "year": 1959,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 64,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "A Bucket of Bllod is a 1959 B movie, produced and directed by Roger Corman and starring Dick Miller, who plays Walter Paisley, a waiter in a hip cafe frequented by artists and poets. Walter dreams of being an artist as well and all it takes to set him on the right path is a dead cat. You can find out more about A Bucket of Blood at A Passion For Horror .",
-   "src": {
-    "archive": "ABucketOfBlood1959"
-   },
-   "poster": "https://archive.org/services/img/ABucketOfBlood1959",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-silentnightbloodynight",
    "type": "film",
    "auto": "archive",
@@ -8565,32 +8592,6 @@
    "lic": "Creative Commons (by/3.0)"
   },
   {
-   "id": "ar-tonightandeverynight",
-   "type": "film",
-   "auto": "archive",
-   "title": "Tonightandeverynight",
-   "year": 1930,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "otr",
-   "src": {
-    "archive": "Tonightandeverynight"
-   },
-   "poster": "https://archive.org/services/img/Tonightandeverynight",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-aliceswonderland",
    "type": "film",
    "auto": "archive",
@@ -8614,6 +8615,32 @@
     "archive": "AlicesWonderland"
    },
    "poster": "https://archive.org/services/img/AlicesWonderland",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-tonightandeverynight",
+   "type": "film",
+   "auto": "archive",
+   "title": "Tonightandeverynight",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "otr",
+   "src": {
+    "archive": "Tonightandeverynight"
+   },
+   "poster": "https://archive.org/services/img/Tonightandeverynight",
    "lic": "Domaine public"
   },
   {
@@ -8727,6 +8754,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-cc-1917-10-22-theadventurer",
+   "type": "film",
+   "auto": "archive",
+   "title": "Charlie Chaplin's \"The Adventurer\"",
+   "year": 1917,
+   "by": "Inconnu",
+   "genres": [
+    "Muet",
+    "Aventure"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "expr",
+   "pal": [
+    "#5a3d2a",
+    "#140b06",
+    "#e8c27a"
+   ],
+   "tagline": "",
+   "desc": "Charlie Chaplin's 62nd Film Released Oct. 22 1917 The Adventurer is a short comedy film written and directed by Charlie Chaplin. It is the last out of the twelve films made while he was under contract for the Mutual Film Corportation. Chaplin plays an escaped convict on the run from prison guards. He falls into favor with a wealthy family after he saves a young lady (Edna Purviance) from drowning, but her suitor…",
+   "src": {
+    "archive": "CC_1917_10_22_TheAdventurer"
+   },
+   "poster": "https://archive.org/services/img/CC_1917_10_22_TheAdventurer",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-thescarletpimpernel",
    "type": "film",
    "auto": "archive",
@@ -8778,33 +8832,6 @@
     "archive": "flight_to_nowhere"
    },
    "poster": "https://archive.org/services/img/flight_to_nowhere",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-cc-1917-10-22-theadventurer",
-   "type": "film",
-   "auto": "archive",
-   "title": "Charlie Chaplin's \"The Adventurer\"",
-   "year": 1917,
-   "by": "Inconnu",
-   "genres": [
-    "Muet",
-    "Aventure"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "expr",
-   "pal": [
-    "#5a3d2a",
-    "#140b06",
-    "#e8c27a"
-   ],
-   "tagline": "",
-   "desc": "Charlie Chaplin's 62nd Film Released Oct. 22 1917 The Adventurer is a short comedy film written and directed by Charlie Chaplin. It is the last out of the twelve films made while he was under contract for the Mutual Film Corportation. Chaplin plays an escaped convict on the run from prison guards. He falls into favor with a wealthy family after he saves a young lady (Edna Purviance) from drowning, but her suitor…",
-   "src": {
-    "archive": "CC_1917_10_22_TheAdventurer"
-   },
-   "poster": "https://archive.org/services/img/CC_1917_10_22_TheAdventurer",
    "lic": "Domaine public"
   },
   {
@@ -8861,6 +8888,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-drums-in-the-deep-south",
+   "type": "film",
+   "auto": "archive",
+   "title": "Drums in the Deep South",
+   "year": 1951,
+   "by": "Inconnu",
+   "genres": [
+    "Historique"
+   ],
+   "age": "Tous publics",
+   "min": 86,
+   "art": "epic",
+   "pal": [
+    "#8a3d1a",
+    "#1a0a04",
+    "#ffb35c"
+   ],
+   "tagline": "",
+   "desc": "A small Confederate unit is ordered to prevent the passage of Federal trains for as long as possible. The IMDB entry is here . (The video is interlaced in the MPEG2 file. If viewing with VLC, deinterlace with menu-path Video/Deinterlace/Blend.)",
+   "src": {
+    "archive": "Drums_in_the_Deep_South"
+   },
+   "poster": "https://archive.org/services/img/Drums_in_the_Deep_South",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-theincrediblepetrifiedworld",
    "type": "film",
    "auto": "archive",
@@ -8886,32 +8939,6 @@
     "archive": "TheIncrediblePetrifiedWorld"
    },
    "poster": "https://archive.org/services/img/TheIncrediblePetrifiedWorld",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-drums-in-the-deep-south",
-   "type": "film",
-   "auto": "archive",
-   "title": "Drums in the Deep South",
-   "year": 1951,
-   "by": "Inconnu",
-   "genres": [
-    "Historique"
-   ],
-   "age": "Tous publics",
-   "min": 86,
-   "art": "epic",
-   "pal": [
-    "#8a3d1a",
-    "#1a0a04",
-    "#ffb35c"
-   ],
-   "tagline": "",
-   "desc": "A small Confederate unit is ordered to prevent the passage of Federal trains for as long as possible. The IMDB entry is here . (The video is interlaced in the MPEG2 file. If viewing with VLC, deinterlace with menu-path Video/Deinterlace/Blend.)",
-   "src": {
-    "archive": "Drums_in_the_Deep_South"
-   },
-   "poster": "https://archive.org/services/img/Drums_in_the_Deep_South",
    "lic": "Domaine public"
   },
   {
@@ -9286,32 +9313,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-under-california-stars",
-   "type": "film",
-   "auto": "archive",
-   "title": "Under California Stars",
-   "year": 1948,
-   "by": "Edward J. White",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "Rancher Roy and his boys track down a gang who have stolen Trigger and are holding him for ransom.",
-   "src": {
-    "archive": "under_california_stars"
-   },
-   "poster": "https://archive.org/services/img/under_california_stars",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-aliceinwonderland1915-503",
    "type": "film",
    "auto": "archive",
@@ -9336,6 +9337,32 @@
     "archive": "AliceInWonderland1915_503"
    },
    "poster": "https://archive.org/services/img/AliceInWonderland1915_503",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-under-california-stars",
+   "type": "film",
+   "auto": "archive",
+   "title": "Under California Stars",
+   "year": 1948,
+   "by": "Edward J. White",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Rancher Roy and his boys track down a gang who have stolen Trigger and are holding him for ransom.",
+   "src": {
+    "archive": "under_california_stars"
+   },
+   "poster": "https://archive.org/services/img/under_california_stars",
    "lic": "Domaine public"
   },
   {
@@ -9421,6 +9448,33 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-bowery-at-midnight",
+   "type": "film",
+   "auto": "archive",
+   "title": "Bowery at Midnight",
+   "year": 1942,
+   "by": "Inconnu",
+   "genres": [
+    "Horreur",
+    "Policier"
+   ],
+   "age": "12+",
+   "min": 62,
+   "art": "horror",
+   "pal": [
+    "#2a2f2a",
+    "#050605",
+    "#c9c3a6"
+   ],
+   "tagline": "",
+   "desc": "Bela Lugosi. By day, professor of psychology. By night, proprietor of a soup-kitchen that serves as the base for his criminal activities. Tom Neal of \"Detour\" fame also appears. \"How often have I told you to keep that cat from desecrating my graves!\"",
+   "src": {
+    "archive": "Bowery_at_Midnight"
+   },
+   "poster": "https://archive.org/services/img/Bowery_at_Midnight",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-take-me-back-to-oklahoma",
    "type": "film",
    "auto": "archive",
@@ -9501,33 +9555,6 @@
     "archive": "HisGirlFriday-1940"
    },
    "poster": "https://archive.org/services/img/HisGirlFriday-1940",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-bowery-at-midnight",
-   "type": "film",
-   "auto": "archive",
-   "title": "Bowery at Midnight",
-   "year": 1942,
-   "by": "Inconnu",
-   "genres": [
-    "Horreur",
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 62,
-   "art": "horror",
-   "pal": [
-    "#2a2f2a",
-    "#050605",
-    "#c9c3a6"
-   ],
-   "tagline": "",
-   "desc": "Bela Lugosi. By day, professor of psychology. By night, proprietor of a soup-kitchen that serves as the base for his criminal activities. Tom Neal of \"Detour\" fame also appears. \"How often have I told you to keep that cat from desecrating my graves!\"",
-   "src": {
-    "archive": "Bowery_at_Midnight"
-   },
-   "poster": "https://archive.org/services/img/Bowery_at_Midnight",
    "lic": "Domaine public"
   },
   {
@@ -9637,32 +9664,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-thelawlessfrontier1934",
-   "type": "film",
-   "auto": "archive",
-   "title": "The Lawless Frontier",
-   "year": 1934,
-   "by": "Inconnu",
-   "genres": [
-    "Drame"
-   ],
-   "age": "Tous publics",
-   "min": 49,
-   "art": "drama",
-   "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
-   ],
-   "tagline": "",
-   "desc": "John Tobin's (John Wayne) parents are killed by an outlaw. John teams up with Dusty to find the bad guy. Mystic Nights Videos",
-   "src": {
-    "archive": "TheLawlessFrontier1934"
-   },
-   "poster": "https://archive.org/services/img/TheLawlessFrontier1934",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-cc-1916-05-27-police",
    "type": "film",
    "auto": "archive",
@@ -9686,6 +9687,32 @@
     "archive": "CC_1916_05_27_Police"
    },
    "poster": "https://archive.org/services/img/CC_1916_05_27_Police",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-thelawlessfrontier1934",
+   "type": "film",
+   "auto": "archive",
+   "title": "The Lawless Frontier",
+   "year": 1934,
+   "by": "Inconnu",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 49,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "John Tobin's (John Wayne) parents are killed by an outlaw. John teams up with Dusty to find the bad guy. Mystic Nights Videos",
+   "src": {
+    "archive": "TheLawlessFrontier1934"
+   },
+   "poster": "https://archive.org/services/img/TheLawlessFrontier1934",
    "lic": "Domaine public"
   },
   {
@@ -10064,33 +10091,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-africa-speaks",
-   "type": "film",
-   "auto": "archive",
-   "title": "Africa Speaks",
-   "year": 1930,
-   "by": "Inconnu",
-   "genres": [
-    "Documentaire",
-    "Aventure"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "lumiere",
-   "pal": [
-    "#c9b28a",
-    "#2a2214",
-    "#fff6e0"
-   ],
-   "tagline": "",
-   "desc": "You can find more information regarding this film on its IMDb page .",
-   "src": {
-    "archive": "africa_speaks"
-   },
-   "poster": "https://archive.org/services/img/africa_speaks",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-fog-island-1945",
    "type": "film",
    "auto": "archive",
@@ -10115,6 +10115,33 @@
     "archive": "Fog_island_1945"
    },
    "poster": "https://archive.org/services/img/Fog_island_1945",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-africa-speaks",
+   "type": "film",
+   "auto": "archive",
+   "title": "Africa Speaks",
+   "year": 1930,
+   "by": "Inconnu",
+   "genres": [
+    "Documentaire",
+    "Aventure"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "lumiere",
+   "pal": [
+    "#c9b28a",
+    "#2a2214",
+    "#fff6e0"
+   ],
+   "tagline": "",
+   "desc": "You can find more information regarding this film on its IMDb page .",
+   "src": {
+    "archive": "africa_speaks"
+   },
+   "poster": "https://archive.org/services/img/africa_speaks",
    "lic": "Domaine public"
   },
   {
@@ -10144,6 +10171,32 @@
    "lic": "Domaine public (œuvre de 1929)"
   },
   {
+   "id": "ar-fluegelschlagen",
+   "type": "film",
+   "auto": "archive",
+   "title": "1975 Flügelschlagen (wing flapping)",
+   "year": 1975,
+   "by": "Lutz Mommartz",
+   "genres": [
+    "Drame"
+   ],
+   "age": "Tous publics",
+   "min": 80,
+   "art": "drama",
+   "pal": [
+    "#5c2a3d",
+    "#12060c",
+    "#ffb38a"
+   ],
+   "tagline": "",
+   "desc": "With Margret Gloddek and Ingrid Lutz Der author and his partners. Multiple relationship as a way of life. The entire trilogy: 1976 Flügelschlagen (Wing flapping) Trilogie 1, 16 min 1978 Mehr als Zwei (More than two) Trilogie 2, 16:45 min 1979 Schattenkur (Cure of shadows) Trilogie 3, 15 min",
+   "src": {
+    "archive": "FLUEGELSCHLAGEN"
+   },
+   "poster": "https://archive.org/services/img/FLUEGELSCHLAGEN",
+   "lic": "Creative Commons (by-nc-sa/4.0)"
+  },
+  {
    "id": "ar-thisisnotatest",
    "type": "film",
    "auto": "archive",
@@ -10171,30 +10224,31 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-fluegelschlagen",
+   "id": "ar-evilbrainfromouterspace",
    "type": "film",
    "auto": "archive",
-   "title": "1975 Flügelschlagen (wing flapping)",
-   "year": 1975,
-   "by": "Lutz Mommartz",
+   "title": "Evil Brain From Outer Space",
+   "year": 1964,
+   "by": "Inconnu",
    "genres": [
-    "Drame"
+    "Science-fiction",
+    "Action"
    ],
    "age": "Tous publics",
    "min": 80,
-   "art": "drama",
+   "art": "scifi",
    "pal": [
-    "#5c2a3d",
-    "#12060c",
-    "#ffb38a"
+    "#3d8aff",
+    "#060a1a",
+    "#ff3d8a"
    ],
    "tagline": "",
-   "desc": "With Margret Gloddek and Ingrid Lutz Der author and his partners. Multiple relationship as a way of life. The entire trilogy: 1976 Flügelschlagen (Wing flapping) Trilogie 1, 16 min 1978 Mehr als Zwei (More than two) Trilogie 2, 16:45 min 1979 Schattenkur (Cure of shadows) Trilogie 3, 15 min",
+   "desc": "This Modified American version is in the public domain. From IMDB: A monstrous evil brain from outer space leads his minions on a crusade to conquer the universe, and unleashes hideous monsters on Earth that spread deadly diseases. Superhero Starman must rescue Earth from the menace of the evil brain while battling armies of monsters the brain sends against him.",
    "src": {
-    "archive": "FLUEGELSCHLAGEN"
+    "archive": "EvilBrainFromOuterSpace"
    },
-   "poster": "https://archive.org/services/img/FLUEGELSCHLAGEN",
-   "lic": "Creative Commons (by-nc-sa/4.0)"
+   "poster": "https://archive.org/services/img/EvilBrainFromOuterSpace",
+   "lic": "Domaine public"
   },
   {
    "id": "ar-port-of-new-york",
@@ -10300,33 +10354,6 @@
     "archive": "great_commandment"
    },
    "poster": "https://archive.org/services/img/great_commandment",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-evilbrainfromouterspace",
-   "type": "film",
-   "auto": "archive",
-   "title": "Evil Brain From Outer Space",
-   "year": 1964,
-   "by": "Inconnu",
-   "genres": [
-    "Science-fiction",
-    "Action"
-   ],
-   "age": "Tous publics",
-   "min": 80,
-   "art": "scifi",
-   "pal": [
-    "#3d8aff",
-    "#060a1a",
-    "#ff3d8a"
-   ],
-   "tagline": "",
-   "desc": "This Modified American version is in the public domain. From IMDB: A monstrous evil brain from outer space leads his minions on a crusade to conquer the universe, and unleashes hideous monsters on Earth that spread deadly diseases. Superhero Starman must rescue Earth from the menace of the evil brain while battling armies of monsters the brain sends against him.",
-   "src": {
-    "archive": "EvilBrainFromOuterSpace"
-   },
-   "poster": "https://archive.org/services/img/EvilBrainFromOuterSpace",
    "lic": "Domaine public"
   },
   {
@@ -11238,6 +11265,32 @@
    "lic": "Domaine public"
   },
   {
+   "id": "ar-bluesteel",
+   "type": "film",
+   "auto": "archive",
+   "title": "Blue Steel",
+   "year": 1934,
+   "by": "Paul Malvern",
+   "genres": [
+    "Western"
+   ],
+   "age": "Tous publics",
+   "min": 54,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "When Sheriff Jake Withers (George Hayes) sees John Carruthers (John Wayne) at the safe and then finds the payroll gone, he trails him. Just as he is about to arrest him, John saves his life. Still suspicious, he joins up with the man and later they learn that Melgrove (Edward Peil Sr.), the towns leading citizen, is trying to take over the area's ranches by having his gang stop all incoming supply wagons. Almost all…",
+   "src": {
+    "archive": "BlueSteel"
+   },
+   "poster": "https://archive.org/services/img/BlueSteel",
+   "lic": "Domaine public"
+  },
+  {
    "id": "ar-silent-cockeyed-gems-from-the-memory-of-",
    "type": "film",
    "auto": "archive",
@@ -11340,6 +11393,33 @@
     "archive": "YoungLand"
    },
    "poster": "https://archive.org/services/img/YoungLand",
+   "lic": "Domaine public"
+  },
+  {
+   "id": "ar-bar-zbadmen",
+   "type": "film",
+   "auto": "archive",
+   "title": "Bar-Z Bad Men",
+   "year": 1937,
+   "by": "A.W. Hackel",
+   "genres": [
+    "Western",
+    "Romance"
+   ],
+   "age": "Tous publics",
+   "min": 51,
+   "art": "western",
+   "pal": [
+    "#c96a2a",
+    "#2a1206",
+    "#ffcf5c"
+   ],
+   "tagline": "",
+   "desc": "Jim Waters (Johnny Mack Brown) arrives at Ed Parks' (Jack Rockwell) ranch to find Parks' cattle herd mysteriously increased. Hamp Harvey (Frank LaRue) has been losing cattle and he suspects Parks. But the culprit is Harvey's foreman Brent (Dick Curtis) who gets his orders from the town's leading citizen Sig Bostell (Tom London). Bostell wants Harvey's ranch and after trying to frame Harvey by killing Parks, Waters…",
+   "src": {
+    "archive": "Bar-ZBadMen"
+   },
+   "poster": "https://archive.org/services/img/Bar-ZBadMen",
    "lic": "Domaine public"
   },
   {
@@ -11474,59 +11554,6 @@
    "lic": "Domaine public"
   },
   {
-   "id": "ar-bluesteel",
-   "type": "film",
-   "auto": "archive",
-   "title": "Blue Steel",
-   "year": 1934,
-   "by": "Paul Malvern",
-   "genres": [
-    "Western"
-   ],
-   "age": "Tous publics",
-   "min": 54,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "When Sheriff Jake Withers (George Hayes) sees John Carruthers (John Wayne) at the safe and then finds the payroll gone, he trails him. Just as he is about to arrest him, John saves his life. Still suspicious, he joins up with the man and later they learn that Melgrove (Edward Peil Sr.), the towns leading citizen, is trying to take over the area's ranches by having his gang stop all incoming supply wagons. Almost all…",
-   "src": {
-    "archive": "BlueSteel"
-   },
-   "poster": "https://archive.org/services/img/BlueSteel",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-bar-zbadmen",
-   "type": "film",
-   "auto": "archive",
-   "title": "Bar-Z Bad Men",
-   "year": 1937,
-   "by": "A.W. Hackel",
-   "genres": [
-    "Western",
-    "Romance"
-   ],
-   "age": "Tous publics",
-   "min": 51,
-   "art": "western",
-   "pal": [
-    "#c96a2a",
-    "#2a1206",
-    "#ffcf5c"
-   ],
-   "tagline": "",
-   "desc": "Jim Waters (Johnny Mack Brown) arrives at Ed Parks' (Jack Rockwell) ranch to find Parks' cattle herd mysteriously increased. Hamp Harvey (Frank LaRue) has been losing cattle and he suspects Parks. But the culprit is Harvey's foreman Brent (Dick Curtis) who gets his orders from the town's leading citizen Sig Bostell (Tom London). Bostell wants Harvey's ranch and after trying to frame Harvey by killing Parks, Waters…",
-   "src": {
-    "archive": "Bar-ZBadMen"
-   },
-   "poster": "https://archive.org/services/img/Bar-ZBadMen",
-   "lic": "Domaine public"
-  },
-  {
    "id": "ar-dick-tracys-dilemma",
    "type": "film",
    "auto": "archive",
@@ -11550,32 +11577,6 @@
     "archive": "dick_tracys_dilemma"
    },
    "poster": "https://archive.org/services/img/dick_tracys_dilemma",
-   "lic": "Domaine public"
-  },
-  {
-   "id": "ar-phantom-of-chinatown-1940",
-   "type": "film",
-   "auto": "archive",
-   "title": "Phantom of Chinatown",
-   "year": 1940,
-   "by": "Inconnu",
-   "genres": [
-    "Policier"
-   ],
-   "age": "12+",
-   "min": 62,
-   "art": "noir",
-   "pal": [
-    "#2a2a33",
-    "#050508",
-    "#e8e8f0"
-   ],
-   "tagline": "",
-   "desc": "From IMDb : Detective James Lee Wong is on the scene as archeologist Dr. John Benton, recently returned from an expedition in China where a valuable ancient scroll was recovered, is murdered while giving a lecture on the expedition. Stars: Keye Luke, Grant Withers and Lotus Long This movie can also be found at The Internet Archive here and here . The Mr. Wong series of films Mr. Wong, Detective The Mystery of Mr.…",
-   "src": {
-    "archive": "Phantom_of_Chinatown_1940"
-   },
-   "poster": "https://archive.org/services/img/Phantom_of_Chinatown_1940",
    "lic": "Domaine public"
   },
   {
